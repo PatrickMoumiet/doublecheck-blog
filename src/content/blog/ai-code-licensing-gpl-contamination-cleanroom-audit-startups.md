@@ -125,3 +125,6 @@ For distributed engineering teams engaging global talent, review our comprehensi
 <div class="article-steps-banner my-10">
   <img src="/images/ai-code-licensing-gpl-contamination-cleanroom-audit-startups/steps.webp" alt="AI Code Licensing, GPL Contamination &amp; Cleanroom Audits: Guide Practical Execution Process" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [software source code escrow agreements](/blog/software-ip-escrow-agreements-source-code-release-triggers/).

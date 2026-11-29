@@ -141,3 +141,6 @@ AI contract tools review incoming vendor agreements and outgoing client NDAs, fl
 ---
 
 *General information only. This article is not legal, tax, investment, or accounting advice.*
+
+
+For complementary governance and operational guidelines, review our analysis on [prompt injection data breach notification triggers](/blog/ai-prompt-injection-security-breach-notification-statutes/).

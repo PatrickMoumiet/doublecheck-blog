@@ -161,3 +161,6 @@ Statutory Sanctions Matrix
 <div class="article-steps-banner my-10">
   <img src="/images/delaware-corporate-transparency-act-cta-fin-cen-compliance-founders/steps.webp" alt="Delaware Corporate Transparency Act FinCEN BOI Filing Workflow Execution" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [Delaware franchise tax calculation methods](/blog/delaware-franchise-tax-assumed-par-value-calculation-founders/).

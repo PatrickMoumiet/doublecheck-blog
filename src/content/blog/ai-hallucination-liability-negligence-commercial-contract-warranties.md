@@ -138,3 +138,6 @@ AI contract tools cross-examine generated summaries and redlines against primary
 ---
 
 *General information only. This article is not legal, tax, investment, or accounting advice.*
+
+
+For complementary governance and operational guidelines, review our analysis on [autonomous AI commercial contracting authority](/blog/ai-agent-autonomous-contracting-delegated-authority-liability/).

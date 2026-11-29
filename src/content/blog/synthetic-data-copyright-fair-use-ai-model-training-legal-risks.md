@@ -162,3 +162,6 @@ Enterprise Synthetic Data Verification Standard
 <div class="article-steps-banner my-10">
   <img src="/images/synthetic-data-copyright-fair-use-ai-model-training-legal-risks/steps.webp" alt="Enterprise Synthetic Data Compliance Protocol Execution Roadmap" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [web scraping and crawl boundaries under the CFAA](/blog/ai-data-scraping-robots-txt-cfat-trespass-chattels/).

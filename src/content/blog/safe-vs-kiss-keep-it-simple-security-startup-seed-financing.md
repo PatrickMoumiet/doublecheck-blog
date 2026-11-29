@@ -116,3 +116,6 @@ Note that convertible securities and SAFEs must also be audited on a fully-dilut
 <div class="article-steps-banner my-10">
   <img src="/images/safe-vs-kiss-keep-it-simple-security-startup-seed-financing/steps.webp" alt="SAFE vs KISS Convertible Instruments in Startup Seed Financing Practical Execution Process" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [SEC Rule 506(c) general solicitation guidelines](/blog/sec-form-d-rule-506c-general-solicitation-accredited-investor/).

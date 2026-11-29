@@ -133,3 +133,6 @@ AI contract tools rapidly audit existing foreign shareholder agreements, identif
 ---
 
 *General information only. This article is not legal, tax, investment, or accounting advice.*
+
+
+For complementary governance and operational guidelines, review our analysis on [cross-border corporate restructuring via Delaware Flips](/blog/cross-border-flip-inversion-us-delaware-holding-company/).

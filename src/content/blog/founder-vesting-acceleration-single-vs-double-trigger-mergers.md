@@ -170,3 +170,6 @@ Institutional Acceleration Benchmarks
 <div class="article-steps-banner my-10">
   <img src="/images/founder-vesting-acceleration-single-vs-double-trigger-mergers/steps.webp" alt="Founder Vesting Acceleration Double-Trigger Structuring Execution Roadmap" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [bad leaver equity repurchase procedures](/blog/co-founder-expulsion-bad-leaver-repurchase-delaware-dgcl/).

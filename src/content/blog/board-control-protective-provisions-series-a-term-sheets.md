@@ -166,3 +166,6 @@ To preserve strategic control through multi-class equity structures prior to ins
 To balance investor oversight against corporate governance exposure and evidentiary risks, see our guide on [Board Observer Rights vs Director Fiduciary Duties](/blog/board-observer-rights-vs-director-fiduciary-duty-liabilities).
 
 When negotiating founder equity protections alongside board protective provisions, ensure alignment with standard [founder single vs double-trigger vesting acceleration mechanics](/blog/founder-vesting-acceleration-single-vs-double-trigger-mergers/) to mitigate Section 280G golden parachute exposure.
+
+
+For complementary governance and operational guidelines, review our analysis on [down-round anti-dilution adjustments](/blog/startup-bridge-round-down-round-anti-dilution-ratchets/).

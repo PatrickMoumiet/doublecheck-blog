@@ -179,3 +179,6 @@ Institutional Venture Audit Matrix
 <div class="article-steps-banner my-10">
   <img src="/images/cross-border-ai-ip-assignment-remote-international-contractors/steps.webp" alt="Cross-Border AI IP Assignment Remote International Contractors Practical Execution Flow" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+
+For complementary governance and operational guidelines, review our analysis on [protecting AI model weights under trade secret law](/blog/ai-model-weights-trade-secret-vs-patent-protection/).
