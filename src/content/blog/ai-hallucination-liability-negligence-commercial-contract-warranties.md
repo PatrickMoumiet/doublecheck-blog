@@ -141,3 +141,5 @@ AI contract tools cross-examine generated summaries and redlines against primary
 
 
 For complementary governance and operational guidelines, review our analysis on [autonomous AI commercial contracting authority](/blog/ai-agent-autonomous-contracting-delegated-authority-liability/).
+
+To understand tort exposure beyond commercial warranties, review our deep dive into [AI Hallucinations, Defamation Liability, and Section 230 Immunity](/blog/ai-hallucination-defamation-liability-section-230-immunity/).

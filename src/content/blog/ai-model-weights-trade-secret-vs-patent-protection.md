@@ -63,3 +63,5 @@ If proprietary model weights are exfiltrated by a rogue employee or cyber advers
 - **Role-Based Access Control (RBAC)**: Limit direct weight file download access strictly to essential infrastructure personnel, logging every terminal command and file transfer.
 - **API Guardrails Against Model Extraction**: Implement rate-limiting, noise perturbation, and automated monitoring to defeat query-based model extraction and distillation attacks.
 - **Confidentiality & Inventions Agreements**: Require all research scientists and contractors to execute airtight Proprietary Information and Inventions Agreements (PIIA) explicitly identifying neural network parameters and dataset embeddings as proprietary company secrets.
+
+For detailed legal analysis on training lighter architectures and preserving upstream license integrity, consult our guide on [AI Model Distillation and Synthetic Training Data Legal Risks](/blog/ai-model-distillation-synthetic-training-data-copyright-terms/).

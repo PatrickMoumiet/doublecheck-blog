@@ -169,3 +169,5 @@ When negotiating founder equity protections alongside board protective provision
 
 
 For complementary governance and operational guidelines, review our analysis on [down-round anti-dilution adjustments](/blog/startup-bridge-round-down-round-anti-dilution-ratchets/).
+
+When granting advisory access without full voting seats, see our definitive review on [Board Observer Rights and Fiduciary Privilege in Delaware](/blog/delaware-corporation-board-observer-rights-confidentiality-agreements/).

@@ -173,3 +173,5 @@ Institutional Acceleration Benchmarks
 
 
 For complementary governance and operational guidelines, review our analysis on [bad leaver equity repurchase procedures](/blog/co-founder-expulsion-bad-leaver-repurchase-delaware-dgcl/).
+
+When evaluating pre-IPO liquidity mechanisms, examine our breakdown on [Founder Secondary Stock Sales, Tender Offers, and Securities Exemptions](/blog/founder-secondary-stock-sales-tender-offers-rule-144-exemptions/).

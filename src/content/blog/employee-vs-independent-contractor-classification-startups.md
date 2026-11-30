@@ -112,3 +112,5 @@ It is the IRS form either a business or a worker can file to get an official wor
 ---
 
 *General information only. This article is not legal, tax, investment, or accounting advice.*
+
+For nationwide hiring considerations across remote talent pools, see our guide on [California Non-Compete Bans Under SB 699 and AB 1076](/blog/california-non-compete-ban-sb699-ab1076-out-of-state-remote-employees/).
