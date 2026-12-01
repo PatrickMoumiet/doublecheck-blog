@@ -132,3 +132,5 @@ The ELVIS Act served as the blueprint for federal legislation like the NO FAKES 
 ---
 
 *General information only. This article is not legal, tax, investment, or accounting advice.*
+
+For practical contracting terms when engaging voice actors and talent, review our guide on [Synthetic Voice and Likeness Licensing Agreements](/blog/ai-synthetic-voice-likeness-licensing-contracts-talent-agreements/).

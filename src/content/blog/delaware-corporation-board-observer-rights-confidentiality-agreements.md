@@ -56,3 +56,5 @@ Standard NVCA-aligned side letters and IRA drafting must enforce four vital rest
 4. **Ownership Threshold Sunsets:** Observer rights should terminate automatically if the investor's shareholding falls below a defined equity percentage (e.g., failing to maintain at least 5% of outstanding fully diluted shares).
 
 Structuring board observer rights with disciplined exclusion clauses prevents costly privilege litigation, protects proprietary roadmaps, and aligns investor participation with sound Delaware corporate hygiene.
+
+To understand majority exit mechanisms that compel holdout stockholders, read our analysis of [Delaware Drag-Along Rights and Minority Freeze-Out Mergers](/blog/delaware-corporation-drag-along-rights-minority-freeze-out-mergers/).

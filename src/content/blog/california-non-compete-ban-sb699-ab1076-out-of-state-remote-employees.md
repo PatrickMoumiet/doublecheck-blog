@@ -57,3 +57,5 @@ Enterprise human resource and legal teams should execute four strategic adjustme
 4. **Implement Clean Departure Protocols:** Structure formal offboarding interviews and technical exit audits, securing written certifications that departing employees have returned all company devices, cloud credentials, and intellectual property.
 
 By understanding the aggressive boundaries of SB 699 and AB 1076, enterprises can recruit top technical talent across California without triggering statutory fines or costly litigation.
+
+When litigating departures involving confidential corporate assets, examine how California courts apply [Trade Secret Preemption Under CUTSA Against Fiduciary Claims](/blog/trade-secret-preemption-cutsa-breach-fiduciary-duty-claims/).
