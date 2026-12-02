@@ -49,3 +49,5 @@ Four essential structural pillars must be negotiated:
 4. **Data Stewardship & Model Unlearning Covenants:** Contractually govern the life cycle of raw audio training data. Upon license expiration or termination for cause, the licensee must agree to delete reference audio stems and retire fine-tuned LoRA checkpoints from commercial production clusters.
 
 By integrating transparent usage metering and unambiguous consent protocols, entertainment and tech companies harness cutting-edge generative audio while insulating their brands from costly publicity disputes.
+
+For constitutional and regulatory limits on political voice cloning, see our analysis of [AI Deepfakes in Elections and First Amendment Scrutiny](/blog/ai-deepfake-election-fraud-first-amendment-state-regulations/).
