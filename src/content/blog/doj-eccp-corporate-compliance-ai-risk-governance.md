@@ -109,6 +109,7 @@ Corporations seeking to align their compliance programs with the DOJ ECCP standa
 [DoubleCheck](https://www.contactdoublecheck.com) provides businesses, general counsel, and enterprise teams with automated contract review, AI-assisted verification, and regulatory compliance assurance. DoubleCheck helps teams audit vendor agreements, navigate algorithmic hiring laws across California, Illinois, and New York, verify truth-in-advertising substantiation, and connect with experienced attorneys to ensure compliance with emerging federal and state AI regulations.
 
 **Related reading:**
+- [Enterprise Shadow AI & Trade Secret Risks](/blog/enterprise-shadow-ai-employee-use-policy-trade-secret-risks/)
 - [FTC Operation AI Comply: Enforcement & Rules](/blog/ftc-operation-ai-comply-deceptive-ai-claims-enforcement/)
 - [SEC AI Washing Enforcement on Investment Advisers](/blog/sec-ai-washing-enforcement-investment-advisers-marketing-rule/)
 - [NIST AI Risk Management Framework Compliance](/blog/nist-ai-risk-management-framework-generative-ai-compliance/)
