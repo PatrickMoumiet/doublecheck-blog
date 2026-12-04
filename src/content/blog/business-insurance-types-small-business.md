@@ -80,7 +80,9 @@ Insurance also does not replace the paperwork that limits owner exposure, such a
 
 An AI tool can help you list your risks and draft questions for an agent, but it cannot see your actual policy wording. Have a licensed agent or an attorney check exclusions and limits before you rely on coverage.
 
-**Related reading:** [HIPAA for Small Business: When It Applies and the Basics](/blog/hipaa-small-business-when-it-applies-and-basics/)
+**Related reading:**
+- [AI Cyber Insurance Coverage & Tech E&O Gaps](/blog/ai-cyber-insurance-coverage-llm-hallucinations-errors-omissions/)
+- [HIPAA for Small Business: When It Applies and the Basics](/blog/hipaa-small-business-when-it-applies-and-basics/)
 
 ## Where DoubleCheck fits
 
