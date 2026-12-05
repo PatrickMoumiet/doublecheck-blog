@@ -62,7 +62,7 @@ This checklist covers the areas investors commonly review.
 
 ## 3. IP assignments
 
-Investors want proof that founders, employees, and contractors assigned their intellectual property to the company. They also look for registered patents, trademarks, and copyrights, trade secret documentation, and licenses granted to or from the company. See [confidentiality and IP assignment agreements](/blog/confidentiality-ip-assignment-agreements-startups/) and, for AI-built products, [AI-generated code and IP](/blog/ai-generated-code-ip-startup-founders/).
+Investors want proof that founders, employees, and contractors assigned their intellectual property to the company. They also look for registered patents, trademarks, and copyrights, trade secret documentation, and licenses granted to or from the company. See [confidentiality and IP assignment agreements](/blog/confidentiality-ip-assignment-agreements-startups/) and, for AI-built products, [AI-generated code and IP](/blog/ai-generated-code-ip-startup-founders/) as well as [AI M&A Due Diligence & Reps](/blog/ai-m-and-a-due-diligence-representations-warranties-indemnification/).
 
 ## 4. Employment and contracts
 
