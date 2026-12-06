@@ -93,7 +93,7 @@ If personal data leaves the EEA, the DPA should include or reference a transfer 
 
 Pair this with the [AI vendor contract checklist](/blog/ai-vendor-contract-checklist/), the [state privacy laws checklist](/blog/state-privacy-laws-2027-small-business-checklist/), and the guide on [uploading contracts to ChatGPT and confidentiality](/blog/uploading-contracts-to-chatgpt-confidentiality/). For a broader approach, see [using AI for legal work safely](/blog/small-business-ai-legal-work-safely/).
 
-**Related reading:** [TCPA Text Message Marketing Consent: What Small Businesses Need to Know](/blog/tcpa-text-message-marketing-consent-small-business/); [HIPAA for Small Business: When It Applies and the Basics](/blog/hipaa-small-business-when-it-applies-and-basics/); [Software License Agreement vs SaaS Agreement: Key Differences](/blog/software-license-agreement-vs-saas-agreement-differences/)
+**Related reading:** [RAG & Vector Database Legal Compliance & GDPR](/blog/rag-vector-database-legal-compliance-copyright-privacy-gdpr/); [TCPA Text Message Marketing Consent: What Small Businesses Need to Know](/blog/tcpa-text-message-marketing-consent-small-business/); [HIPAA for Small Business: When It Applies and the Basics](/blog/hipaa-small-business-when-it-applies-and-basics/); [Software License Agreement vs SaaS Agreement: Key Differences](/blog/software-license-agreement-vs-saas-agreement-differences/)
 
 ## Where DoubleCheck fits
 
