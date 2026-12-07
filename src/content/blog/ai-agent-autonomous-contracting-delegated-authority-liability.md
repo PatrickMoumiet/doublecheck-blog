@@ -79,3 +79,4 @@ To deploy autonomous contracting agents while mitigating runaway legal liability
 - **Affirmative Counterparty Disclosures**: Include automated header disclosures stating the agent’s defined scope of authority and transaction caps in electronic handshakes.
 - **Human-in-the-Loop (HITL) Triggers**: Enforce circuit breakers that escalate contracts containing non-standard indemnities, uncapped liabilities, or high-risk terms to legal counsel.
 - **Cryptographic Ephemeral Tokens**: Issue short-lived transaction signing keys bounded to specific session hashes to prevent unauthorized replay transactions.
+- **Protocol-Level Tool Scoping**: When integrating tool-calling protocols, implement comprehensive [Model Context Protocol (MCP) legal and security compliance](/blog/model-context-protocol-mcp-legal-security-compliance-ai-tools/) to prevent unvetted subprocessor leakage and prompt injection liabilities.
