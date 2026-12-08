@@ -50,7 +50,7 @@ toc:
 
 Enterprises deploying large language models or autonomous systems must also implement the companion **Generative AI Profile (NIST AI 600-1)**, which details concrete mitigation actions for 12 generative risk vectors, including hallucinations, data poisoning, prompt injections, and copyright violations. Achieving alignment provides critical legal protections and shields against corporate liability under state algorithmic discrimination statutes.
 
-For corporate counsel and engineering leads managing SaaS compliance, review our related guides on [protecting trade secrets and cybersecurity in cloud tools](/blog/ai-agent-gmail-slack-drive-security-checklist/) and [data breach notification laws for commercial entities](/blog/state-data-breach-notification-laws-small-business/).
+For corporate counsel and engineering leads managing SaaS compliance, review our related guides on [AI red teaming and safety evaluation legal liability](/blog/ai-red-teaming-safety-evaluations-legal-liability-enterprise-compliance/), [protecting trade secrets and cybersecurity in cloud tools](/blog/ai-agent-gmail-slack-drive-security-checklist/), and [data breach notification laws for commercial entities](/blog/state-data-breach-notification-laws-small-business/).
 
 ![The Four Core Functions of NIST AI RMF](/images/nist-ai-risk-management-framework-generative-ai-compliance/grid.webp)
 
