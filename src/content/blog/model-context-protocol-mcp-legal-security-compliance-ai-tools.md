@@ -107,4 +107,4 @@ Before deploying autonomous agents across your core infrastructure, ensure your 
 
 ---
 
-*Related reading: Explore our breakdown of [AI Agent Autonomous Contracting & Delegated Authority](/blog/ai-agent-autonomous-contracting-delegated-authority-liability/) and [RAG & Vector Database Legal Compliance](/blog/rag-vector-database-legal-compliance-copyright-privacy-gdpr/).*
+*Related reading: Explore our breakdown of [AI Computer-Use & GUI Agents Legal Compliance](/blog/ai-computer-use-gui-agents-enterprise-legal-liability-compliance/), [AI Agent Autonomous Contracting & Delegated Authority](/blog/ai-agent-autonomous-contracting-delegated-authority-liability/), and [RAG & Vector Database Legal Compliance](/blog/rag-vector-database-legal-compliance-copyright-privacy-gdpr/).*
