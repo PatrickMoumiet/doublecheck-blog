@@ -59,4 +59,4 @@ Enterprise teams must institute four core operational safeguards:
 3. **Regex & Semantic De-duplication:** Execute automated n-gram matching and semantic de-duplication to identify and strip verbatim regurgitations of copyrighted literature, private personal data (PII), or confidential code repositories.
 4. **Independent Representation & Warranty Reviews:** In enterprise M&A and venture financing, acquirers mandate explicit reps confirming models were developed without infringing third-party intellectual property or violating third-party API service agreements.
 
-By formalizing dataset provenance and adhering to cleanroom protocols, AI enterprises protect their valuation, insulate their balance sheets, and secure long-term intellectual property defensibility.
+By formalizing dataset provenance and adhering to cleanroom protocols, AI enterprises protect their valuation, insulate their balance sheets, and secure long-term intellectual property defensibility. For downstream post-training alignment, ensure strict compliance with [RLHF & DPO preference data licensing protocols](/blog/ai-rlhf-dpo-preference-data-licensing-legal-liability-compliance/).
