@@ -149,7 +149,7 @@ Not always. Google says chats reviewed by human reviewers are not deleted when y
 
 **Is a settings check enough to use AI with confidential documents?**
 
-No. Settings are one layer. You also need the contract terms, a data processing agreement where relevant, redaction habits and a view on confidentiality. An attorney can help assess higher-risk uses.
+No. Settings are one layer. You also need the contract terms, a data processing agreement where relevant, redaction habits and a view on confidentiality. If your team is implementing autonomous agents that retain user context over multiple sessions, review our dedicated guide on [AI Agent Memory & Retention: GDPR, CCPA, and Enterprise Privacy Compliance](/blog/ai-agent-memory-retention-enterprise-privacy-gdpr-ccpa-compliance/). An attorney can help assess higher-risk uses.
 
 ---
 
