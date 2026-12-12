@@ -119,4 +119,4 @@ Before you deploy your next model update, ensure your testing logs protect your 
 
 ---
 
-*Related reading: Explore our analysis of [Model Context Protocol (MCP) Legal & Security Compliance](/blog/model-context-protocol-mcp-legal-security-compliance-ai-tools/) and [NIST AI Risk Management Framework Generative AI Compliance](/blog/nist-ai-risk-management-framework-generative-ai-compliance/).*
+*Related reading: Explore our analysis of [AI Guardrails & Firewalls: NeMo, Llama Guard, and Enterprise Legal Compliance](/blog/ai-guardrails-nemo-llamaguard-enterprise-liability-compliance/), [Model Context Protocol (MCP) Legal & Security Compliance](/blog/model-context-protocol-mcp-legal-security-compliance-ai-tools/), and [NIST AI Risk Management Framework Generative AI Compliance](/blog/nist-ai-risk-management-framework-generative-ai-compliance/).*
