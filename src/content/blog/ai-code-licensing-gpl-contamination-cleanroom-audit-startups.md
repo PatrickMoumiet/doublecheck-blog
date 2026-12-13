@@ -127,4 +127,4 @@ For distributed engineering teams engaging global talent, review our comprehensi
 </div>
 
 
-For complementary governance and operational guidelines, review our analysis on [software source code escrow agreements](/blog/software-ip-escrow-agreements-source-code-release-triggers/).
+For complementary governance and operational guidelines, review our analysis on [AI Code Generation Audits: ISO 42001, SOC 2, and Cleanroom IP Compliance](/blog/ai-code-generation-audit-soc2-iso42001-cleanroom-enterprise-compliance/) and [software source code escrow agreements](/blog/software-ip-escrow-agreements-source-code-release-triggers/).
