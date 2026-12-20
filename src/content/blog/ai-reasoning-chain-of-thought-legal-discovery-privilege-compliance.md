@@ -117,7 +117,7 @@ The boundary between innovative reasoning AI and devastating evidentiary discove
 
 At **DoubleCheck Legal**, we combine deep technical understanding of generative AI architectures with battle-tested litigation defense:
 - **Privileged AI Investigations**: We structure and supervise internal corporate compliance audits and IP investigations under full attorney-client privilege.
-- **E-Discovery & Spoliation Defense**: We help general counsel design defensible ESI retention schedules and AI prompt logging policies that withstand federal discovery challenges.
+- **E-Discovery & Spoliation Defense**: We help general counsel design defensible ESI retention schedules and AI prompt logging policies that withstand federal discovery challenges. For an end-to-end framework on Rule 26(g) certifications and TAR validation, explore our comprehensive [AI e-Discovery & FRCP Spoliation Guide](/blog/ai-ediscovery-frcp-compliance-llm-evidence-spoliation-guide/).
 - **Certified Attorney Document Verification**: "AI drafts, certified attorneys verify." We ensure your company reaps the productivity gains of frontier reasoning models while keeping your proprietary secrets and legal strategies completely protected.
 
 Protect your enterprise deliberation. Partner with certified corporate and AI regulatory counsel at DoubleCheck Legal today.
