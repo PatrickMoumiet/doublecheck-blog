@@ -104,7 +104,7 @@ When companies deploy AI to generate, negotiate, or analyze contracts, relying s
 Directors should direct independent risk advisors to conduct a comprehensive audit of their Directors and Officers (D&O) liability insurance policies. Key review points include:
 * Confirming that traditional policy exclusions for intellectual property infringement or regulatory fines do not inadvertently bar defense costs in AI derivative actions.
 * Ensuring broad advancement of legal defense expenses under corporate bylaws and certificate of incorporation provisions (DGCL § 145).
-* Reviewing cyber liability riders to confirm coverage for algorithmic errors, systemic data breaches, and model disruption liabilities.
+* Reviewing cyber liability riders to confirm coverage for algorithmic errors, systemic data breaches, and model disruption liabilities. For public registrants, ensure your protocols align with [SEC Cybersecurity Form 8-K & Item 106 Disclosure Rules](/blog/sec-cybersecurity-rules-form-8-k-item-106-disclosure-compliance/).
 
 ---
 
