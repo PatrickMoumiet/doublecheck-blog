@@ -23,7 +23,12 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		sitemap({
-			filter: (page) => !page.includes('/blog/welcome/') && !page.includes('/learning/'),
+			filter: (page) =>
+				!page.includes('/blog/welcome/') &&
+				!page.includes('/learning/') &&
+				!page.includes('/blog/marriage-green-card-attorney-review-before-filing/') &&
+				!page.includes('/blog/marriage-green-card-rfe-attorney-response-guide/') &&
+				!page.includes('/blog/marriage-green-card-interview-attorney-los-angeles/'),
 			serialize(item) {
 				const path = new URL(item.url).pathname;
 				if (lastmod[path]) item.lastmod = lastmod[path];

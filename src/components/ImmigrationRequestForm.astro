@@ -1,0 +1,567 @@
+---
+import { IMMIGRATION_FORM_ENDPOINT, IMMIGRATION_FALLBACK_EMAIL } from '../config/immigrationForm';
+
+interface Props {
+	formId: string;
+	serviceCategory: 'prefiling_review' | 'rfe_response' | 'interview_accompaniment';
+	defaultServiceLabel: string;
+	heading: string;
+	subheading: string;
+	casePlaceholder: string;
+	consentText: string;
+	submitLabel: string;
+	importantNotice?: string;
+}
+
+const {
+	formId,
+	serviceCategory,
+	defaultServiceLabel,
+	heading,
+	subheading,
+	casePlaceholder,
+	consentText,
+	submitLabel,
+	importantNotice,
+} = Astro.props;
+
+const serviceOptions = [
+	'Pre-filing review of a marriage-based application',
+	'Help responding to a Request for Evidence (RFE)',
+	'Attorney accompaniment at an immigration interview',
+	'Not sure / general marriage-based question',
+];
+---
+
+<section id="request-form" class="req-card" aria-labelledby={`${formId}-heading`}>
+	<div class="req-header">
+		<span class="req-eyebrow">Inquiry Form</span>
+		<h2 id={`${formId}-heading`}>{heading}</h2>
+		<p class="req-sub">{subheading}</p>
+	</div>
+
+	<form
+		id={formId}
+		class="req-form"
+		data-service-category={serviceCategory}
+		data-default-service={defaultServiceLabel}
+		data-endpoint={IMMIGRATION_FORM_ENDPOINT}
+		data-fallback-email={IMMIGRATION_FALLBACK_EMAIL}
+		data-page-slug={Astro.url.pathname}
+		novalidate
+	>
+		<!-- Hidden attribution fields populated on load from URL query params -->
+		<input type="hidden" name="landing_page_slug" value={Astro.url.pathname} />
+		<input type="hidden" name="service_category" value={serviceCategory} />
+		<input type="hidden" name="utm_source" value="" />
+		<input type="hidden" name="utm_medium" value="" />
+		<input type="hidden" name="utm_campaign" value="" />
+		<input type="hidden" name="utm_content" value="" />
+		<input type="hidden" name="utm_term" value="" />
+		<input type="hidden" name="matchtype" value="" />
+		<input type="hidden" name="creative" value="" />
+		<input type="hidden" name="loc_physical" value="" />
+		<input type="hidden" name="gclid" value="" />
+
+		<!-- Honeypot spam trap -->
+		<div class="req-hp" aria-hidden="true">
+			<label for={`${formId}-website`}>Leave this blank</label>
+			<input type="text" id={`${formId}-website`} name="company_website" tabindex="-1" autocomplete="off" />
+		</div>
+
+		<div class="req-row">
+			<div class="req-field">
+				<label for={`${formId}-name`}>Full Name <span class="req-star" aria-hidden="true">*</span></label>
+				<input
+					id={`${formId}-name`}
+					name="name"
+					type="text"
+					required
+					maxlength="120"
+					autocomplete="name"
+					placeholder="Your name"
+				/>
+			</div>
+			<div class="req-field">
+				<label for={`${formId}-email`}>Email Address <span class="req-star" aria-hidden="true">*</span></label>
+				<input
+					id={`${formId}-email`}
+					name="email"
+					type="email"
+					required
+					maxlength="255"
+					autocomplete="email"
+					placeholder="you@example.com"
+				/>
+			</div>
+		</div>
+
+		<div class="req-field">
+			<label for={`${formId}-service`}>Service Needed <span class="req-star" aria-hidden="true">*</span></label>
+			<select id={`${formId}-service`} name="service_needed" required>
+				{serviceOptions.map((opt) => (
+					<option value={opt} selected={opt === defaultServiceLabel}>
+						{opt}
+					</option>
+				))}
+			</select>
+		</div>
+
+		<div class="req-field">
+			<label for={`${formId}-case`}>
+				Brief Case Description <span class="req-star" aria-hidden="true">*</span>
+			</label>
+			<textarea
+				id={`${formId}-case`}
+				name="case_description"
+				rows="5"
+				required
+				maxlength="1000"
+				placeholder={casePlaceholder}
+			></textarea>
+			<div class="req-helper-row">
+				<span class="req-helper">
+					Do not include SSNs, A-Numbers, receipt numbers, passport numbers, or financial account numbers.
+				</span>
+				<span class="req-counter" data-counter-for={`${formId}-case`}>0 / 1000</span>
+			</div>
+		</div>
+
+		<label class="req-consent" for={`${formId}-consent`}>
+			<input id={`${formId}-consent`} name="consent" type="checkbox" required />
+			<span>{consentText}</span>
+		</label>
+
+		<div class="req-error" role="alert" aria-live="polite" hidden></div>
+		<div class="req-success" role="status" aria-live="polite" hidden></div>
+
+		<button type="submit" class="req-submit">{submitLabel}</button>
+
+		<div class="req-notices">
+			<p>
+				<strong>Privacy / CCPA Notice at Collection:</strong> DoubleCheck Legal, Inc. collects your name,
+				email address, and inquiry summary solely to review your request, communicate with you, and
+				explore whether an independent attorney is available to assist. We do not sell your personal
+				information or share it for cross-context behavioral advertising. You may request access or
+				deletion of your data by emailing
+				<a href="mailto:admin@contactdoublecheck.com">admin@contactdoublecheck.com</a> (we respond
+				within 45 days as required by applicable law). Review our
+				<a href="https://contactdoublecheck.com/privacy">Privacy Policy</a> and
+				<a href="https://contactdoublecheck.com/terms">Terms of Service</a>.
+			</p>
+			<p>
+				<strong>Attorney Advertisement:</strong> Attorneys accessible through DoubleCheck are independent
+				attorneys. DoubleCheck Legal, Inc. is not a law firm or an &ldquo;attorney referral service.&rdquo;
+				{importantNotice && <> {importantNotice}</>}
+			</p>
+		</div>
+	</form>
+</section>
+
+<style>
+	.req-card {
+		margin-top: 2.75rem;
+		padding: 1.75rem;
+		border: 1px solid #d1d5db;
+		border-top: 3px solid #2953ff;
+		border-radius: 10px;
+		background: #f8f9fb;
+		scroll-margin-top: 84px;
+	}
+
+	.req-eyebrow {
+		display: inline-block;
+		font-family: var(--mono);
+		font-size: 0.7rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: #2953ff;
+		margin-bottom: 0.4rem;
+	}
+
+	.req-header h2 {
+		font-family: var(--imm-sans);
+		font-size: 1.35rem;
+		margin: 0 0 0.45rem;
+		color: #111827;
+	}
+
+	.req-sub {
+		font-size: 0.93rem;
+		color: #4b5563;
+		margin: 0 0 1.4rem;
+		line-height: 1.5;
+	}
+
+	.req-form {
+		display: flex;
+		flex-direction: column;
+		gap: 1.1rem;
+	}
+
+	.req-hp {
+		position: absolute;
+		left: -10000px;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+	}
+
+	.req-row {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+	}
+
+	.req-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+
+	.req-field label {
+		font-size: 0.86rem;
+		font-weight: 600;
+		color: #111827;
+	}
+
+	.req-star {
+		color: #dc2626;
+	}
+
+	.req-field input,
+	.req-field select,
+	.req-field textarea {
+		width: 100%;
+		padding: 0.65rem 0.75rem;
+		border: 1px solid #cbd5e1;
+		border-radius: 6px;
+		background: #ffffff;
+		color: #111827;
+		font-family: var(--imm-sans);
+		font-size: 0.94rem;
+		line-height: 1.5;
+		transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	}
+
+	.req-field input:focus,
+	.req-field select:focus,
+	.req-field textarea:focus {
+		outline: none;
+		border-color: #2953ff;
+		box-shadow: 0 0 0 3px rgba(41, 83, 255, 0.14);
+	}
+
+	.req-helper-row {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		font-size: 0.76rem;
+		color: #6b7280;
+		line-height: 1.4;
+	}
+
+	.req-counter {
+		font-family: var(--mono);
+		white-space: nowrap;
+		flex-shrink: 0;
+	}
+
+	.req-consent {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.65rem;
+		font-size: 0.81rem;
+		line-height: 1.5;
+		color: #374151;
+		cursor: pointer;
+	}
+
+	.req-consent input[type='checkbox'] {
+		width: 1rem;
+		height: 1rem;
+		margin-top: 0.2rem;
+		flex-shrink: 0;
+		accent-color: #2953ff;
+	}
+
+	.req-submit {
+		width: 100%;
+		padding: 0.8rem 1.25rem;
+		border: none;
+		border-radius: 6px;
+		background: #2953ff;
+		color: #ffffff;
+		font-family: var(--imm-sans);
+		font-size: 0.96rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: background 0.15s ease;
+	}
+
+	.req-submit:hover {
+		background: #1d4ed8;
+	}
+
+	.req-submit:disabled {
+		opacity: 0.65;
+		cursor: not-allowed;
+	}
+
+	.req-error {
+		padding: 0.75rem 0.9rem;
+		border-radius: 6px;
+		background: #fef2f2;
+		border: 1px solid #fecaca;
+		color: #991b1b;
+		font-size: 0.85rem;
+	}
+
+	.req-success {
+		padding: 0.85rem 1rem;
+		border-radius: 6px;
+		background: #ecfdf5;
+		border: 1px solid #a7f3d0;
+		color: #065f46;
+		font-size: 0.88rem;
+		line-height: 1.5;
+	}
+
+	.req-notices {
+		margin-top: 0.25rem;
+		padding-top: 0.9rem;
+		border-top: 1px solid #e5e7eb;
+		font-size: 0.74rem;
+		line-height: 1.55;
+		color: #6b7280;
+	}
+
+	.req-notices p {
+		margin: 0 0 0.55rem;
+	}
+
+	.req-notices p:last-child {
+		margin-bottom: 0;
+	}
+
+	.req-notices a {
+		color: #2953ff;
+		text-decoration: underline;
+	}
+
+	@media (max-width: 600px) {
+		.req-card {
+			padding: 1.25rem;
+		}
+		.req-row {
+			grid-template-columns: 1fr;
+		}
+		.req-helper-row {
+			flex-direction: column;
+			gap: 0.2rem;
+		}
+	}
+</style>
+
+<script>
+	const trackingParams = [
+		'utm_source',
+		'utm_medium',
+		'utm_campaign',
+		'utm_content',
+		'utm_term',
+		'matchtype',
+		'creative',
+		'loc_physical',
+		'gclid',
+	];
+
+	function safeGtag(eventName: string, params: Record<string, unknown>) {
+		const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+		if (typeof w.gtag === 'function') {
+			w.gtag('event', eventName, params);
+		}
+	}
+
+	document.querySelectorAll<HTMLFormElement>('form.req-form').forEach((form) => {
+		const urlParams = new URLSearchParams(window.location.search);
+		const attribution: Record<string, string> = {};
+
+		for (const key of trackingParams) {
+			const val = urlParams.get(key) ?? '';
+			attribution[key] = val;
+			const hidden = form.querySelector<HTMLInputElement>(`input[name="${key}"]`);
+			if (hidden) hidden.value = val;
+		}
+
+		const serviceCategory = form.dataset.serviceCategory ?? '';
+		const defaultService = form.dataset.defaultService ?? '';
+		const endpoint = (form.dataset.endpoint ?? '').trim();
+		const fallbackEmail = form.dataset.fallbackEmail ?? 'admin@contactdoublecheck.com';
+		const pageSlug = form.dataset.pageSlug ?? window.location.pathname;
+
+		const caseField = form.querySelector<HTMLTextAreaElement>('textarea[name="case_description"]');
+		const counter = caseField
+			? form.querySelector<HTMLElement>(`[data-counter-for="${caseField.id}"]`)
+			: null;
+		const errorBox = form.querySelector<HTMLElement>('.req-error');
+		const successBox = form.querySelector<HTMLElement>('.req-success');
+		const submitBtn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+
+		if (caseField && counter) {
+			const updateCount = () => {
+				counter.textContent = `${caseField.value.length} / 1000`;
+			};
+			caseField.addEventListener('input', updateCount);
+			updateCount();
+		}
+
+		let formStarted = false;
+		const markFormStart = () => {
+			if (formStarted) return;
+			formStarted = true;
+			safeGtag('immigration_form_start', {
+				service_category: serviceCategory,
+				form_id: form.id,
+				utm_campaign: attribution.utm_campaign,
+				utm_content: attribution.utm_content,
+			});
+		};
+
+		form.addEventListener('focusin', markFormStart, { once: true });
+		form.addEventListener('input', markFormStart, { once: true });
+
+		function showError(msg: string) {
+			if (successBox) successBox.hidden = true;
+			if (errorBox) {
+				errorBox.textContent = msg;
+				errorBox.hidden = false;
+			}
+		}
+
+		function showSuccess(msg: string) {
+			if (errorBox) errorBox.hidden = true;
+			if (successBox) {
+				successBox.textContent = msg;
+				successBox.hidden = false;
+			}
+		}
+
+		form.addEventListener('submit', async (event) => {
+			event.preventDefault();
+			if (errorBox) errorBox.hidden = true;
+
+			const hp = form.querySelector<HTMLInputElement>('input[name="company_website"]')?.value ?? '';
+			if (hp.trim() !== '') return;
+
+			const name = (form.querySelector<HTMLInputElement>('input[name="name"]')?.value ?? '').trim();
+			const email = (form.querySelector<HTMLInputElement>('input[name="email"]')?.value ?? '').trim();
+			const selectedService =
+				form.querySelector<HTMLSelectElement>('select[name="service_needed"]')?.value ?? '';
+			const caseDescription = (caseField?.value ?? '').trim();
+			const consentChecked =
+				form.querySelector<HTMLInputElement>('input[name="consent"]')?.checked ?? false;
+
+			if (!name) return showError('Please enter your full name.');
+			if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+				return showError('Please enter a valid email address.');
+			}
+			if (!selectedService) return showError('Please select the service you are asking about.');
+			if (!caseDescription) return showError('Please share a brief description of your situation.');
+			if (!consentChecked) {
+				return showError('Please review and check the acknowledgment box before submitting.');
+			}
+
+			const serviceMatchesPage = selectedService === defaultService;
+			const payload = {
+				name,
+				email,
+				service_needed: selectedService,
+				case_description: caseDescription,
+				consent_accepted: true,
+				landing_page_slug: pageSlug,
+				service_category: serviceCategory,
+				service_matches_page: serviceMatchesPage,
+				submitted_at: new Date().toISOString(),
+				...attribution,
+			};
+
+			if (endpoint) {
+				if (submitBtn) submitBtn.disabled = true;
+				try {
+					const response = await fetch(endpoint, {
+						method: 'POST',
+						headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+						body: JSON.stringify(payload),
+					});
+					if (!response.ok) {
+						throw new Error(`Submission failed (${response.status})`);
+					}
+					safeGtag('generate_lead', {
+						lead_type: 'immigration_demand_test',
+						service_category: serviceCategory,
+						selected_service: selectedService,
+						service_matches_page: serviceMatchesPage,
+						utm_campaign: attribution.utm_campaign,
+						utm_content: attribution.utm_content,
+						value: 0,
+						currency: 'USD',
+					});
+					form.reset();
+					if (counter) counter.textContent = '0 / 1000';
+					showSuccess(
+						'Thank you — your inquiry was received. Submitting this form does not create an attorney-client relationship or guarantee availability.'
+					);
+				} catch {
+					showError(
+						`We could not submit the form right now. Please try again or email ${fallbackEmail}.`
+					);
+				} finally {
+					if (submitBtn) submitBtn.disabled = false;
+				}
+				return;
+			}
+
+			// Transparent mailto fallback (matches contactdoublecheck.com/contact) until POST endpoint is configured.
+			const trackingSummary = [
+				attribution.utm_campaign ? `Campaign: ${attribution.utm_campaign}` : '',
+				attribution.utm_content ? `Variant: ${attribution.utm_content}` : '',
+				attribution.utm_term ? `Term: ${attribution.utm_term}` : '',
+				attribution.gclid ? `GCLID: ${attribution.gclid}` : '',
+			]
+				.filter(Boolean)
+				.join(' | ');
+
+			const bodyLines = [
+				`Name: ${name}`,
+				`Email: ${email}`,
+				`Service Needed: ${selectedService}`,
+				`Page Category: ${serviceCategory}`,
+				'',
+				'Brief Case Description:',
+				caseDescription,
+				'',
+				'Consent Acknowledged: Yes (18+, not legal advice / no attorney-client relationship / no privilege)',
+				trackingSummary ? `Ref: ${trackingSummary}` : '',
+			].filter(Boolean);
+
+			const subject = `[Marriage Immigration Inquiry] ${selectedService}`;
+			const mailtoHref = `mailto:${fallbackEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+
+			safeGtag('generate_lead_mailto_fallback', {
+				lead_type: 'immigration_demand_test',
+				service_category: serviceCategory,
+				selected_service: selectedService,
+				service_matches_page: serviceMatchesPage,
+				utm_campaign: attribution.utm_campaign,
+				utm_content: attribution.utm_content,
+			});
+
+			showSuccess(
+				`Opening your email app addressed to ${fallbackEmail} with your inquiry summary. Please review and send the email to complete your request.`
+			);
+			window.location.href = mailtoHref;
+		});
+	});
+</script>

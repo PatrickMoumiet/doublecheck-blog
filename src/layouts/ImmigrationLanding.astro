@@ -1,0 +1,458 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+
+interface Props {
+	title: string;
+	seoTitle?: string;
+	description: string;
+	pubDate: string;
+	categoryLabel: string;
+	readTime: string;
+	noindex?: boolean;
+}
+
+const {
+	title,
+	seoTitle,
+	description,
+	pubDate,
+	categoryLabel,
+	readTime,
+	noindex = true,
+} = Astro.props;
+
+const formattedDate = new Date(`${pubDate}T12:00:00Z`).toLocaleDateString('en-US', {
+	year: 'numeric',
+	month: 'long',
+	day: 'numeric',
+	timeZone: 'UTC',
+});
+
+const postUrl = new URL(Astro.url.pathname, Astro.site).toString();
+
+const articleSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'Article',
+	mainEntityOfPage: {
+		'@type': 'WebPage',
+		'@id': postUrl,
+	},
+	headline: title,
+	description,
+	datePublished: `${pubDate}T12:00:00Z`,
+	publisher: {
+		'@type': 'Organization',
+		name: 'DoubleCheck Legal',
+		url: 'https://contactdoublecheck.com',
+		logo: {
+			'@type': 'ImageObject',
+			url: 'https://contactdoublecheck.com/favicon.png',
+		},
+	},
+};
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={seoTitle ?? title} description={description} type="article" noindex={noindex} />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+		<style>
+			:root {
+				--imm-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+				--imm-ink: #111827;
+				--imm-body: #374151;
+				--imm-muted: #6b7280;
+				--imm-border: #e5e7eb;
+				--imm-surface: #f8f9fb;
+				--imm-accent: #2953ff;
+				--imm-accent-dark: #1d4ed8;
+			}
+
+			body {
+				font-family: var(--imm-sans);
+				color: var(--imm-body);
+				background: #ffffff;
+				font-size: 16.5px;
+				line-height: 1.7;
+			}
+
+			.imm-header {
+				background: #ffffff;
+				border-bottom: 1px solid var(--imm-border);
+				padding: 0 1.25rem;
+				position: sticky;
+				top: 0;
+				z-index: 20;
+			}
+
+			.imm-header-inner {
+				max-width: 960px;
+				margin: 0 auto;
+				min-height: 62px;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 1rem;
+			}
+
+			.imm-brand {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.5rem;
+				text-decoration: none;
+				color: var(--imm-ink);
+				font-family: var(--mono);
+				font-size: 0.85rem;
+				font-weight: 700;
+				letter-spacing: 0.14em;
+				text-transform: uppercase;
+			}
+
+			.imm-brand img {
+				border: none;
+				border-radius: 0;
+				flex-shrink: 0;
+			}
+
+			.imm-brand span.muted {
+				color: var(--imm-muted);
+			}
+
+			.imm-nav-actions {
+				display: flex;
+				align-items: center;
+				gap: 1rem;
+			}
+
+			.imm-nav-link {
+				font-family: var(--mono);
+				font-size: 0.75rem;
+				text-transform: uppercase;
+				letter-spacing: 0.06em;
+				color: var(--imm-muted);
+				text-decoration: none;
+				font-weight: 600;
+			}
+
+			.imm-nav-link:hover {
+				color: var(--imm-ink);
+			}
+
+			.imm-nav-cta {
+				display: inline-flex;
+				align-items: center;
+				padding: 0.5rem 0.9rem;
+				background: var(--imm-accent);
+				color: #ffffff;
+				border-radius: 6px;
+				text-decoration: none;
+				font-family: var(--imm-sans);
+				font-size: 0.85rem;
+				font-weight: 600;
+				white-space: nowrap;
+				transition: background 0.15s ease;
+			}
+
+			.imm-nav-cta:hover {
+				background: var(--imm-accent-dark);
+				color: #ffffff;
+			}
+
+			.imm-main {
+				width: 100%;
+				max-width: 760px;
+				margin: 0 auto;
+				padding: 2.5rem 1.25rem 4rem;
+			}
+
+			.imm-hero {
+				margin-bottom: 2rem;
+				padding-bottom: 1.5rem;
+				border-bottom: 1px solid var(--imm-border);
+			}
+
+			.imm-eyebrow-row {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.5rem 0.9rem;
+				margin-bottom: 0.9rem;
+			}
+
+			.imm-badge {
+				display: inline-block;
+				font-family: var(--mono);
+				font-size: 0.7rem;
+				font-weight: 600;
+				text-transform: uppercase;
+				letter-spacing: 0.08em;
+				color: var(--imm-accent);
+				background: rgba(41, 83, 255, 0.08);
+				padding: 0.25rem 0.6rem;
+				border-radius: 999px;
+			}
+
+			.imm-meta {
+				font-family: var(--mono);
+				font-size: 0.72rem;
+				color: var(--imm-muted);
+				letter-spacing: 0.03em;
+			}
+
+			.imm-title {
+				font-family: var(--imm-sans);
+				font-size: clamp(1.75rem, 4vw, 2.35rem);
+				font-weight: 700;
+				line-height: 1.2;
+				letter-spacing: -0.025em;
+				text-transform: none;
+				color: var(--imm-ink);
+				margin: 0 0 0.85rem;
+			}
+
+			.imm-subtitle {
+				font-size: 1.05rem;
+				color: var(--imm-muted);
+				line-height: 1.6;
+				margin: 0 0 1.2rem;
+			}
+
+			.imm-top-actions {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.75rem 1.15rem;
+			}
+
+			.imm-top-cta {
+				display: inline-flex;
+				align-items: center;
+				padding: 0.65rem 1.1rem;
+				background: var(--imm-ink);
+				color: #ffffff;
+				text-decoration: none;
+				border-radius: 6px;
+				font-size: 0.9rem;
+				font-weight: 600;
+				transition: background 0.15s ease;
+			}
+
+			.imm-top-cta:hover {
+				background: #1f2937;
+				color: #ffffff;
+			}
+
+			.imm-disclaimer-pill {
+				font-size: 0.8rem;
+				color: var(--imm-muted);
+			}
+
+			.imm-article :global(h2) {
+				font-family: var(--imm-sans);
+				font-size: 1.38rem;
+				font-weight: 700;
+				text-transform: none;
+				letter-spacing: -0.015em;
+				color: var(--imm-ink);
+				margin: 2.25rem 0 0.75rem;
+				line-height: 1.3;
+			}
+
+			.imm-article :global(h3) {
+				font-family: var(--imm-sans);
+				font-size: 1.08rem;
+				font-weight: 700;
+				color: var(--imm-ink);
+				margin: 1.5rem 0 0.5rem;
+			}
+
+			.imm-article :global(p) {
+				margin: 0 0 1.1rem;
+			}
+
+			.imm-article :global(ul),
+			.imm-article :global(ol) {
+				margin: 0 0 1.25rem;
+				padding-left: 1.4rem;
+			}
+
+			.imm-article :global(li) {
+				margin-bottom: 0.55rem;
+			}
+
+			.imm-article :global(a) {
+				color: var(--imm-accent);
+				text-decoration: underline;
+				text-underline-offset: 2px;
+			}
+
+			.imm-article :global(a:hover) {
+				color: var(--imm-accent-dark);
+			}
+
+			.imm-article :global(.callout) {
+				background: var(--imm-surface);
+				border: 1px solid var(--imm-border);
+				border-left: 3px solid var(--imm-accent);
+				border-radius: 6px;
+				padding: 1rem 1.2rem;
+				margin: 1.5rem 0;
+				font-size: 0.94rem;
+			}
+
+			.imm-article :global(.callout p:last-child) {
+				margin-bottom: 0;
+			}
+
+			.imm-article :global(.two-col-grid) {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 1rem;
+				margin: 1.25rem 0 1.5rem;
+			}
+
+			.imm-article :global(.info-card) {
+				background: var(--imm-surface);
+				border: 1px solid var(--imm-border);
+				border-radius: 8px;
+				padding: 1rem 1.15rem;
+			}
+
+			.imm-article :global(.info-card h3) {
+				margin-top: 0;
+				margin-bottom: 0.55rem;
+				font-size: 0.98rem;
+			}
+
+			.imm-article :global(.info-card ul) {
+				margin-bottom: 0;
+				padding-left: 1.15rem;
+				font-size: 0.93rem;
+			}
+
+			.imm-footer {
+				background: var(--imm-surface);
+				border-top: 1px solid var(--imm-border);
+				padding: 2rem 1.25rem 3rem;
+				font-family: var(--imm-sans);
+				font-size: 0.82rem;
+				color: var(--imm-muted);
+			}
+
+			.imm-footer-inner {
+				max-width: 820px;
+				margin: 0 auto;
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+				text-align: center;
+			}
+
+			.imm-footer-nav {
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 0.6rem 1.25rem;
+				font-family: var(--mono);
+				font-size: 0.72rem;
+			}
+
+			.imm-footer-nav a {
+				color: var(--imm-muted);
+				text-decoration: none;
+			}
+
+			.imm-footer-nav a:hover {
+				color: var(--imm-ink);
+				text-decoration: underline;
+			}
+
+			.imm-footer-legal {
+				font-size: 0.74rem;
+				line-height: 1.55;
+				margin: 0;
+				color: var(--imm-muted);
+			}
+
+			.imm-footer-legal strong {
+				color: #374151;
+			}
+
+			@media (max-width: 640px) {
+				.imm-nav-link {
+					display: none;
+				}
+				.imm-main {
+					padding-top: 1.75rem;
+				}
+				.imm-article :global(.two-col-grid) {
+					grid-template-columns: 1fr;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<header class="imm-header">
+			<div class="imm-header-inner">
+				<a href="https://contactdoublecheck.com" class="imm-brand" aria-label="DoubleCheck Legal home">
+					<img src="/logo-square.png" alt="" width="24" height="24" />
+					<span>DOUBLE<span class="muted">CHECK</span></span>
+				</a>
+				<div class="imm-nav-actions">
+					<a href="https://blog.contactdoublecheck.com/blog" class="imm-nav-link">Guides</a>
+					<a href="#request-form" class="imm-nav-cta">Request Info</a>
+				</div>
+			</div>
+		</header>
+
+		<main class="imm-main">
+			<article class="imm-article">
+				<header class="imm-hero">
+					<div class="imm-eyebrow-row">
+						<span class="imm-badge">{categoryLabel}</span>
+						<span class="imm-meta">Published {formattedDate} · {readTime}</span>
+					</div>
+					<h1 class="imm-title">{title}</h1>
+					<p class="imm-subtitle">{description}</p>
+					<div class="imm-top-actions">
+						<a href="#request-form" class="imm-top-cta">Skip to request form ↓</a>
+						<span class="imm-disclaimer-pill">Informational only — not legal advice</span>
+					</div>
+				</header>
+
+				<slot />
+			</article>
+		</main>
+
+		<footer class="imm-footer">
+			<div class="imm-footer-inner">
+				<nav class="imm-footer-nav" aria-label="Footer links">
+					<a href="https://contactdoublecheck.com/">Home</a>
+					<a href="https://blog.contactdoublecheck.com/blog">Blog</a>
+					<a href="https://contactdoublecheck.com/privacy">Privacy Policy</a>
+					<a href="https://contactdoublecheck.com/terms">Terms of Service</a>
+					<a href="mailto:admin@contactdoublecheck.com">admin@contactdoublecheck.com</a>
+				</nav>
+				<p class="imm-footer-legal">
+					DoubleCheck Legal provides access to independent attorneys and informational resources.
+					DoubleCheck is not a law firm and does not provide legal advice. Use of our website is
+					governed by our <a href="https://contactdoublecheck.com/terms">Terms of Service</a> and
+					<a href="https://contactdoublecheck.com/privacy">Privacy Policy</a>.
+				</p>
+				<p class="imm-footer-legal">
+					<strong>ATTORNEY ADVERTISEMENT:</strong> Attorneys accessible through DoubleCheck are
+					independent attorneys. DoubleCheck Legal, Inc. is not an &ldquo;attorney referral service&rdquo;
+					or a law firm. The information you provide to DoubleCheck Legal is not protected by
+					attorney-client privilege. © {new Date().getFullYear()} DoubleCheck Legal, Inc.
+				</p>
+			</div>
+		</footer>
+	</body>
+</html>
