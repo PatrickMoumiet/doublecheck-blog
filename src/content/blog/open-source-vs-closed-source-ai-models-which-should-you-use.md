@@ -91,7 +91,7 @@ Model names and rankings change every few weeks, so we deliberately do not name 
 
 **Handle it yourself vs get an attorney.** Choosing a model for low-risk drafting is a reasonable solo decision. Get an attorney to look when the output will be signed, filed or sent to a counterparty, when a license or vendor agreement has terms you do not understand, or when regulated personal data is involved.
 
-**Related reading:** [AI Contract Review Prompts: What to Ask and What to Verify](/blog/ai-contract-review-prompts-what-to-ask-and-what-to-verify/)
+**Related reading:** [AI Contract Review Prompts: What to Ask and What to Verify](/blog/ai-contract-review-prompts-what-to-ask-and-what-to-verify/) and our legal guide on [Open-Weights AI & Export Controls: EAR, BIS, & Dual-Use Compliance](/blog/open-weights-dual-use-export-controls-ear-bis-ai-compliance/).
 
 ## Where DoubleCheck fits
 
