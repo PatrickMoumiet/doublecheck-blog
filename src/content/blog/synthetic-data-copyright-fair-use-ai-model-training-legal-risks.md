@@ -127,7 +127,7 @@ Four-Factor Fair Use Assessment for Synthetic Training
 
 ## Technical Governance: The Enterprise Synthetic Provenance Standard
 
-To insulate proprietary foundation models from copyright infringement and commercial contract litigation, engineering teams must deploy a four-tier **Synthetic Data Governance Standard**:
+To insulate proprietary foundation models from copyright infringement and commercial contract litigation, engineering teams must deploy a four-tier **Synthetic Data Governance Standard** (see our deep dive on [synthetic data commercial licensing & indemnification](/blog/ai-synthetic-data-indemnification-commercial-licensing-risk/)):
 
 ```
 Enterprise Synthetic Data Verification Standard
