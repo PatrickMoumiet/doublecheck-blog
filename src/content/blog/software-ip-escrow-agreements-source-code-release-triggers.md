@@ -61,4 +61,4 @@ Modern enterprise software environments rely on complex microservices, external 
 - **Third-Party Dependency Documentation**: The deposit must inventory all external open-source packages, API dependencies, encryption keys, and environment variables.
 - **Automated CI/CD Deposit Webhooks**: Rather than annual manual DVD or hard-drive uploads, integrate automated escrow webhooks that deposit code releases following every major production deployment.
 
-To safeguard cloud service commitments alongside source code protections, consult our framework on [SaaS Service Level Agreements and Uptime Dispute Resolution](/blog/saas-sla-service-level-credits-uptime-calculation-disputes/).
+To safeguard cloud service commitments alongside source code protections, consult our framework on [SaaS Service Level Agreements and Uptime Dispute Resolution](/blog/saas-sla-service-level-credits-uptime-calculation-disputes/) and our insolvency guide to [AI Startup Bankruptcy: § 365(n) Licenses, Data Sales & FTC Privacy](/blog/ai-startup-bankruptcy-section-365n-data-assets-ftc-privacy/).

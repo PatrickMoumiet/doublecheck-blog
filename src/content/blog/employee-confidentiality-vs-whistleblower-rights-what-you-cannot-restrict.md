@@ -131,4 +131,6 @@ Define confidential information narrowly with examples, add a carve-out saying e
 
 ---
 
+*Related reading:* Building or hiring at a frontier AI lab? Review California's NDA bans and anti-retaliation mandates in our [California SB 53 (TFAIA) Frontier AI Transparency & Whistleblower Guide](/blog/california-sb-53-tfaia-frontier-ai-transparency-whistleblower/).
+
 *General information only. This article is not legal, tax, investment, or accounting advice.*

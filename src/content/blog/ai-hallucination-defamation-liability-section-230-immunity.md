@@ -63,4 +63,4 @@ Enterprise teams must institute four baseline operational controls:
 3. **Takedown & Entity Suppression Pipelines:** Establish a streamlined, public portal for individuals to report defamatory model outputs, coupled with immediate technical filters to suppress the generation of sensitive personal facts.
 4. **Terms of Service Exclusions:** Update commercial contracts to include explicit user warranties barring the use of outputs for background checks, credit evaluations, or employment screening without human verification.
 
-Engineering rigorous retrieval systems and responsive takedown protocols shields AI ventures from crippling tort litigation while reinforcing system integrity.
+Engineering rigorous retrieval systems and responsive takedown protocols shields AI ventures from crippling tort litigation while reinforcing system integrity. For platforms hosting synthetic media, also implement federal 48-hour NCII obligations detailed in our [TAKE IT DOWN Act 48-Hour Deepfake Takedown & FTC Compliance Guide](/blog/take-it-down-act-deepfake-48-hour-takedown-ftc-compliance/).

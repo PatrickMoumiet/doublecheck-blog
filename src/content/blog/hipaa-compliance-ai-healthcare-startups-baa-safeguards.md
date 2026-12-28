@@ -137,4 +137,6 @@ AI contract tools review commercial agreements to verify mandatory BAA provision
 
 ---
 
+*Related reading:* Shipping AI-enabled medical software (SaMD)? Pair HIPAA controls with our [FDA AI Medical Device PCCP & SaMD Marketing Submission Guide](/blog/fda-ai-medical-device-pccp-samd-marketing-submission-guide/).
+
 *General information only. This article is not legal, tax, investment, or accounting advice.*

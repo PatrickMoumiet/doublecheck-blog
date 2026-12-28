@@ -58,4 +58,4 @@ Venture and corporate legal teams must implement four contractual guardrails:
 3. **Active Claim Procedures:** Require customers to submit written credit claims within 30 days of the incident, supported by technical error logs. Unclaimed credits expire automatically.
 4. **Chronic Failure Termination Rights:** As a balanced compromise, grant enterprise buyers the right to terminate the master agreement without penalty only if uptime falls below 95% in three consecutive billing cycles.
 
-By calibrating uptime formulas and establishing clear remedy boundaries, SaaS vendors and enterprise buyers maintain operational transparency while preserving stable commercial partnerships.
+By calibrating uptime formulas and establishing clear remedy boundaries, SaaS vendors and enterprise buyers maintain operational transparency while preserving stable commercial partnerships. For dedicated AI cluster infrastructure, review our playbook on [GPU Cloud & AI Colocation Compute Contracts: Take-or-Pay, Goodput SLAs & Force Majeure](/blog/gpu-cloud-ai-colocation-compute-contracts-take-or-pay-sla/).

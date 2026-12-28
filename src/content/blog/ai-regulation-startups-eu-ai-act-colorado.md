@@ -114,3 +114,5 @@ For enterprise teams navigating mandatory content authentication and cryptograph
 If deploying automated scoring models or applicant profiling algorithms, read our deep-dive on [California CCPA Automated Decisionmaking Technology (ADMT) Regulations and AI Opt-Out Compliance](/blog/california-ccpa-automated-decision-making-technology-admt-regulations).
 
 For cross-border enterprise deployments facing European Union market entry, review our comprehensive legal guide on [EU AI Act High-Risk Compliance & CE Conformity Assessments](/blog/eu-ai-act-high-risk-compliance-conformity-assessment-us-startups/).
+
+For U.S. startups operating in Texas, review our intent-based compliance breakdown covering [Texas TRAIGA (HB 149) AI Governance, Safe Harbors & AG Enforcement](/blog/texas-traiga-hb-149-ai-governance-compliance-guide/).

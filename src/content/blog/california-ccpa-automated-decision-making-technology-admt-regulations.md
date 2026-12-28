@@ -133,3 +133,5 @@ These risk assessments must be certified by senior executive management and made
 <div class="article-steps-banner my-10">
   <img src="/images/california-ccpa-automated-decision-making-technology-admt-regulations/steps.webp" alt="California CCPA ADMT Regulations &amp; AI Opt-Out: Compliance Guide Practical Execution Process" class="rounded-xl border border-slate-800 shadow-2xl w-full" />
 </div>
+
+*Related reading:* Building consumer-facing conversational AI? Check statutory damages and crisis-response duties in our [California SB 243 & NY AI Companion Chatbot Compliance Guide](/blog/california-sb-243-ny-ai-companion-chatbot-compliance-guide/).

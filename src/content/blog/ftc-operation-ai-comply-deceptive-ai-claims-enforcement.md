@@ -144,4 +144,6 @@ Yes. Deployers and SaaS vendors remain legally responsible for deceptive represe
 
 ---
 
+*Related reading:* Deploying dynamic revenue-management AI? Audit Sherman Act § 1 and California AB 325 exposure in our [Algorithmic Pricing & Antitrust Compliance Guide](/blog/algorithmic-pricing-antitrust-realpage-sherman-act-compliance/).
+
 *General information only. This article is not legal, tax, investment, or accounting advice.*

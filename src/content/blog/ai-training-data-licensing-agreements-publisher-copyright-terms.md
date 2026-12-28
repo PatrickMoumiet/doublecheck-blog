@@ -138,4 +138,6 @@ AI contract tools rapidly benchmark license scope, compare indemnity baskets, de
 
 ---
 
+*Related reading:* Explore the post-2026 federal litigation landscape in our analysis of [AI Fair Use After Thomson Reuters v. ROSS & Bartz v. Anthropic](/blog/ai-fair-use-thomson-reuters-ross-bartz-anthropic-2026/).
+
 *General information only. This article is not legal, tax, investment, or accounting advice.*
