@@ -1,0 +1,143 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Editorial Policy & AI Disclosure | DoubleCheck Legal"
+			description="How DoubleCheck Legal creates, researches, cites, and updates its legal guides—our Who, How, and Why standards, AI-assistance disclosure, and corrections process."
+			type="website"
+		/>
+		<style>
+			main {
+				width: 740px;
+				max-width: calc(100% - 2em);
+				margin: 0 auto;
+				padding: 3em 1em 4em;
+			}
+			.eyebrow {
+				font-size: 0.78em;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.08em;
+				color: var(--accent);
+				margin-bottom: 0.5em;
+			}
+			h1 {
+				margin: 0 0 0.4em;
+				line-height: 1.15;
+			}
+			.updated {
+				color: rgb(var(--gray));
+				font-size: 0.9em;
+				margin-bottom: 2em;
+			}
+			.summary-box {
+				background: var(--card-bg);
+				border: 1px solid rgb(var(--gray-light));
+				border-left: 4px solid var(--accent);
+				border-radius: 6px;
+				padding: 1.2em 1.4em;
+				margin: 1.5em 0 2em;
+			}
+			.summary-box p {
+				margin: 0;
+				line-height: 1.6;
+			}
+			h2 {
+				margin-top: 2em;
+				margin-bottom: 0.5em;
+				padding-top: 0.5em;
+				border-top: 1px solid rgb(var(--gray-light));
+			}
+			ul {
+				padding-left: 1.3em;
+			}
+			li {
+				margin-bottom: 0.55em;
+				line-height: 1.55;
+			}
+			p {
+				line-height: 1.65;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="eyebrow">Transparency &amp; Standards</div>
+			<h1>Editorial Policy &amp; AI Disclosure</h1>
+			<p class="updated">Last updated: December 30, 2026</p>
+
+			<div class="summary-box">
+				<p>
+					<strong>General information only — not legal advice.</strong> Guides on
+					<code>blog.contactdoublecheck.com</code> are researched and drafted with AI-assisted workflows
+					supervised by the DoubleCheck Legal team and checked against cited primary sources. Articles
+					are <strong>not</strong> written by licensed attorneys unless explicitly stated, and reading
+					this blog does not create an attorney-client relationship.
+				</p>
+			</div>
+
+			<h2>1. Who Creates This Content</h2>
+			<p>
+				This publication is operated by <a href="https://contactdoublecheck.com" target="_blank" rel="noopener">DoubleCheck Legal</a>,
+				a platform founded by Patrick Moumiet that helps startups, small businesses, and operators
+				prepare legal documents and connect with independent licensed attorneys for review.
+			</p>
+			<ul>
+				<li><strong>Named team contributors</strong> (e.g., <em>Patrick Moumiet</em>) oversee editorial scope, source selection, and publication updates.</li>
+				<li><strong>Organizational bylines</strong> (<em>DoubleCheck Legal Team</em> / <em>DoubleCheck Legal Engineering Team</em>) denote research guides produced using our internal AI-assisted editorial workflow.</li>
+				<li><strong>No fabricated credentials:</strong> We never invent fictional attorneys, fake headshots, or unverified bar numbers. If an independent licensed attorney reviews a specific guide, that attorney’s name, jurisdiction, and review date will be stated accurately.</li>
+			</ul>
+
+			<h2>2. How Our Guides Are Created (AI Disclosure)</h2>
+			<p>
+				Legal rules, filing fees, and court decisions change frequently. We use AI research and drafting
+				tools to synthesize publicly available primary sources quickly and present structured comparisons,
+				timelines, and checklists:
+			</p>
+			<ul>
+				<li><strong>Primary-source grounding:</strong> Our target standard prioritizes direct links to official statutes, federal and state agency pages (<code>.gov</code>), court records, state bar guidance, and university legal resources (e.g., Cornell LII).</li>
+				<li><strong>Clear attribution &amp; dates:</strong> Articles display publication dates and, when refreshed with updated laws or fee tables, a visible <em>Last updated</em> date.</li>
+				<li><strong>Diagrams &amp; tables:</strong> Summary charts and workflow graphics are generated programmatically to visualize statutory requirements and checklists cited in each post.</li>
+				<li><strong>Continuous review:</strong> We actively audit older posts to prune overlap, add direct primary-source links, and correct outdated statutory timelines.</li>
+			</ul>
+
+			<h2>3. Why We Publish These Guides</h2>
+			<p>
+				Our purpose is practical and reader-first: to help founders, CTOs, small-business owners, and
+				international entrepreneurs understand legal terms, statutory deadlines, typical fee structures,
+				and compliance risks <em>before</em> they sign a contract or hire counsel.
+			</p>
+			<p>
+				Knowing the right questions to ask saves time and reduces unnecessary hourly legal bills. When a
+				decision involves high stakes, active litigation, fundraising, immigration filings, or state-specific
+				exceptions, we recommend verifying your documents with an independent licensed attorney through
+				<a href="https://contactdoublecheck.com/marketplace" target="_blank" rel="noopener">DoubleCheck Legal</a>
+				or your own counsel.
+			</p>
+
+			<h2>4. Corrections, Updates &amp; Feedback</h2>
+			<p>
+				Spot an outdated statute, broken citation, or inaccurate fee? Please tell us via our
+				<a href="https://contactdoublecheck.com/contact" target="_blank" rel="noopener">contact page</a>
+				with the article URL and source reference. Verified corrections are updated promptly with a revised
+				<code>Last updated</code> timestamp.
+			</p>
+
+			<h2>5. Independence &amp; Legal Disclaimer</h2>
+			<p>
+				Attorneys accessible through the DoubleCheck Legal marketplace are independent licensed
+				professionals—not employees or agents of DoubleCheck Legal. An attorney-client relationship forms
+				only if an attorney expressly accepts your engagement. Nothing on this site constitutes legal,
+				tax, accounting, or investment advice.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>

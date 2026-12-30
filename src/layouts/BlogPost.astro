@@ -85,6 +85,9 @@ const productCta = isTemplateTopic
 const postUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const imageUrl = heroImage ? new URL(heroImage.src, Astro.site).toString() : undefined;
 
+const isOrgAuthor = authorName ? /doublecheck legal/i.test(authorName) : false;
+const editorialPolicyUrl = new URL('/editorial-policy/', Astro.site).toString();
+
 // Structured data for search and AI answer engines (GEO):
 // Article metadata + BreadcrumbList + FAQPage schema
 const articleSchema = {
@@ -99,7 +102,13 @@ const articleSchema = {
 	...(imageUrl && { image: imageUrl }),
 	datePublished: pubDate.toISOString(),
 	...(updatedDate && { dateModified: updatedDate.toISOString() }),
-	...(authorName && { author: { '@type': 'Person', name: authorName } }),
+	...(authorName && {
+		author: {
+			'@type': isOrgAuthor ? 'Organization' : 'Person',
+			name: authorName,
+			url: editorialPolicyUrl,
+		},
+	}),
 	publisher: {
 		'@type': 'Organization',
 		name: 'DoubleCheck Legal',
@@ -221,6 +230,41 @@ const faqSchema = faq && faq.length > 0 && {
 				display: block;
 				font-weight: 600;
 				color: rgb(var(--black));
+			}
+			.byline a.byline-name {
+				text-decoration: none;
+				border-bottom: 1px dotted rgb(var(--gray));
+			}
+			.byline a.byline-name:hover {
+				color: var(--accent);
+				border-bottom-color: var(--accent);
+			}
+			.byline-disclosure {
+				display: block;
+				font-size: 0.78em;
+				color: rgb(var(--gray));
+				margin-top: 0.15em;
+			}
+			.byline-disclosure a {
+				color: rgb(var(--gray-dark));
+				text-decoration: underline;
+			}
+			.editorial-disclosure {
+				margin: 2.5em 0 1.5em;
+				padding: 1em 1.25em;
+				background: var(--card-bg);
+				border: 1px solid rgb(var(--gray-light));
+				border-left: 3px solid rgb(var(--gray));
+				border-radius: 6px;
+				font-size: 0.88em;
+				line-height: 1.55;
+				color: rgb(var(--gray-dark));
+			}
+			.editorial-disclosure strong {
+				color: rgb(var(--black));
+			}
+			.editorial-disclosure a {
+				color: var(--accent);
 			}
 			.toc {
 				border: 1px solid rgb(var(--gray-light));
@@ -345,8 +389,12 @@ const faqSchema = faq && faq.length > 0 && {
 								<div class="byline">
 									{authorImage && <img src={authorImage} alt={authorName} />}
 									<span class="byline-text">
-										<span class="byline-label">Written by</span>
-										<span class="byline-name">{authorName}</span>
+										<span class="byline-label">Published by</span>
+										<a class="byline-name" href="/editorial-policy/">{authorName}</a>
+										<span class="byline-disclosure">
+											AI-assisted research guide · Not legal advice ·{' '}
+											<a href="/editorial-policy/">How this was created</a>
+										</span>
 									</span>
 								</div>
 							)
@@ -368,6 +416,13 @@ const faqSchema = faq && faq.length > 0 && {
 						)
 					}
 					<slot />
+					<aside class="editorial-disclosure" aria-label="Editorial policy and AI disclosure">
+						<strong>How this guide was created:</strong> Researched and drafted using AI-assisted workflows
+						supervised by DoubleCheck Legal, grounded in cited public sources where linked. General
+						information only—not legal advice, and not authored by a licensed attorney unless explicitly
+						noted. Read our <a href="/editorial-policy/">Editorial Policy &amp; AI Disclosure</a> or{' '}
+						<a href="https://contactdoublecheck.com/contact" target="_blank" rel="noopener">report a correction</a>.
+					</aside>
 					<aside class="contextual-cta">
 						<span class="cta-badge">{productCta.badge}</span>
 						<h3 class="cta-heading">{productCta.heading}</h3>

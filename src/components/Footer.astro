@@ -6,6 +6,13 @@ const today = new Date();
 	<p class="eyebrow-line">
 		© {today.getFullYear()} <a href="https://contactdoublecheck.com" target="_blank">DoubleCheck Legal</a>
 	</p>
+	<p class="footer-links">
+		<a href="/editorial-policy/">Editorial Policy &amp; AI Disclosure</a>
+		<span>·</span>
+		<a href="https://contactdoublecheck.com/contact" target="_blank" rel="noopener">Report a Correction</a>
+		<span>·</span>
+		<a href="https://contactdoublecheck.com/marketplace" target="_blank" rel="noopener">Attorney Review</a>
+	</p>
 	<div class="social-links">
 		<a href="https://www.linkedin.com/company/doublechecklegal/" target="_blank">
 			<span class="sr-only">DoubleCheck Legal on LinkedIn</span>
@@ -60,6 +67,17 @@ const today = new Date();
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 		margin-bottom: 0;
+	}
+	.footer-links {
+		margin: 0.6em 0 0;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.55em;
+		font-size: 0.92em;
+	}
+	.footer-links a {
+		text-decoration: underline;
 	}
 	footer a {
 		color: rgb(var(--gray-dark));
