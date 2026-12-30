@@ -1,8 +1,9 @@
 ---
 title: 'Joining a US Accelerator as an International Founder: Visa Options for YC, Techstars and More'
-seoTitle: 'Accelerator Visa Options for International Founders'
-description: 'What visa or status can international founders use for YC, Techstars and other U.S. accelerators: B-1, ESTA, O-1A, F-1, E-2 and work rules.'
+seoTitle: 'YC & Techstars Visa Options: B-1 vs O-1A vs E-2 (2027)'
+description: 'No accelerator visa exists. Compare B-1/ESTA, O-1A, F-1 CPT/OPT, E-2 & L-1A rules for YC and Techstars founders—plus salary, equity & work-auth traps.'
 pubDate: 'Nov 13 2026'
+updatedDate: 'Dec 30 2026'
 authorName: 'Patrick Moumiet'
 faq:
   - question: 'Do I need a visa before applying to YC?'
@@ -43,6 +44,14 @@ toc:
 
 ![Three route options for international founders joining a U.S. accelerator](/images/accelerator-in-the-us-international-founders-visa-yc-techstars/cols.webp)
 
+| Status / Visa | Work Allowed in U.S.? | Take U.S. Salary? | Accelerator Fit |
+| :--- | :---: | :---: | :--- |
+| **ESTA / B-1 Visitor** | **No** (meetings/networking only) | **No** | Short trips, investor meetings, Demo Day prep — verify activities with counsel |
+| **O-1A** | **Yes** (petitioned startup) | **Yes** | Best uncapped long-term founder route; requires 3 of 8 USCIS criteria |
+| **F-1 (CPT / OPT)** | **Authorized only** | **OPT/authorized** | Must clear DSO first; OPT allows self-employment, CPT generally does not |
+| **E-2 Treaty Investor** | **Yes** (own entity) | **Yes** | Treaty-country passport + ≥50% ownership + substantial at-risk investment |
+| **L-1A New Office** | **Yes** (U.S. affiliate) | **Yes** | Existing foreign company + 1 yr qualifying work abroad in last 3 years |
+
 ## 2. What YC and Techstars say
 
 Attribute the program, not the blog posts, when you can.
@@ -81,7 +90,7 @@ Each route has a catch. Sources are attributed.
 
 ## Where DoubleCheck fits
 
-[DoubleCheck](https://www.contactdoublecheck.com) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
+[DoubleCheck Legal](https://contactdoublecheck.com/marketplace) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
 
 **Sources:** [Y Combinator FAQ](https://ycombinator.com/faq); [Techstars blog on work visas](https://www.techstars.com/blog/advice/work-visas-for-founders-tips-for-international-startups-launching-in-the-u-s); [TechCrunch, Ask Sophie (May 2023)](https://techcrunch.com/2023/05/17/ask-sophie-which-visas-are-best-for-u-s-startup-accelerators/); [State Department, B-1 fact sheet](https://travel.state.gov/content/travel/en/us-visas/business/b-1-fact-sheet.html); [USCIS, O-1 visa](https://uscis.gov/o-1); [State Department, Treaty Traders and Treaty Investors (archived)](https://webarchive.library.unt.edu/eot2008/20080916081503/http://travel.state.gov/visa/temp/types/types_1273.html); [Harvard HIO, entrepreneurial activities](https://hio.harvard.edu/entrepreneurial-activities); [ASU ISSC, entrepreneurship](https://issc.asu.edu/index.php/entrepreneur). Techstars blog is from 2021.
 

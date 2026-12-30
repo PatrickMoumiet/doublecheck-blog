@@ -1,8 +1,9 @@
 ---
 title: 'How to Void or Cancel a Contract: Grounds and Limits for Small Businesses'
-seoTitle: 'How to Void or Cancel a Contract: Grounds and Limits'
-description: 'How to void or cancel a contract: void vs voidable, grounds like fraud and duress, limits like ratification and delay, and when to involve an attorney.'
+seoTitle: 'How to Void or Cancel a Contract: 7 Legal Grounds (2027)'
+description: 'Can you void or cancel a signed contract? Compare void vs voidable rules, 7 legal grounds (fraud, duress, mistake), ratification traps & 3-day myths.'
 pubDate: 'Nov 18 2026'
+updatedDate: 'Dec 30 2026'
 authorName: 'Patrick Moumiet'
 faq:
   - question: 'What is the difference between a void and a voidable contract?'
@@ -48,6 +49,12 @@ toc:
 **Quick answer:** To void or cancel a contract you need a legal reason, not just a bad deal. A void contract is invalid from the start (for example, an illegal purpose); a voidable contract is valid until the protected party chooses to cancel it, usually because of fraud, misrepresentation, duress, undue influence, incapacity or a serious mistake. If you have no such ground, your realistic options are the contract's own exit rights, a negotiated cancellation, or an amendment. Stopping performance without legal grounds can expose you to a breach claim. Rules and deadlines vary by state, so this guide covers the grounds and limits to understand before you act.
 
 ![Six common grounds for voiding or cancelling a contract](/images/how-to-void-or-cancel-a-contract-grounds-and-limits/grid.webp)
+
+| Category | Valid at Signing? | Who Can Cancel? | Classic Example | Effect of Delay / Performing |
+| :--- | :---: | :--- | :--- | :--- |
+| **Void** | **No** | Neither party (unenforceable) | Illegal purpose or void-by-statute contract | Cannot be revived by later approval |
+| **Voidable** | **Yes** (until cancelled) | Protected party only | Fraud, duress, undue influence, minor, mutual mistake | **Ratification** risk — delay or performing can waive cancellation |
+| **Unenforceable** | Formed, blocked in court | Defense to enforcement | Missing required writing (Statute of Frauds) | Check state exceptions (e.g., partial performance) |
 
 ## 2. Void vs. voidable vs. unenforceable
 
@@ -120,7 +127,7 @@ Not sure how to pick? See [how to choose a good lawyer](/blog/how-to-choose-good
 
 ## Where DoubleCheck fits
 
-[DoubleCheck](https://www.contactdoublecheck.com) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
+[DoubleCheck Legal](https://contactdoublecheck.com/marketplace) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
 
 **Sources:** [Cornell LII, Voidable](https://www.law.cornell.edu/wex/voidable); [Nolo, Can I Cancel a Contract Within Three Days of Signing It?](https://www.nolo.com/legal-encyclopedia/question-cancel-contract-three-days-28073.html); [FTC, Cooling-Off Rule, 16 CFR Part 429](https://www.ftc.gov/legal-library/browse/rules/cooling-period-sales-made-home-or-other-locations).
 

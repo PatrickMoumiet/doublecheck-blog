@@ -1,8 +1,9 @@
 ---
 title: 'Lawyer Not Returning Calls? What You Can Do Before You Switch'
-seoTitle: 'Lawyer Not Returning Calls? What to Do Before You Switch'
-description: 'Lawyer not returning calls? Learn the duty to communicate, an escalation ladder, how to request your file, billing questions, and when to switch.'
+seoTitle: 'Lawyer Not Returning Calls? 5-Step Action Plan (2027)'
+description: 'Lawyer ghosting you? Follow this 5-step escalation plan: Rule 1.4 rights, file request script, CA/TX bar help programs, unearned fee refunds & switching.'
 pubDate: 'Nov 17 2026'
+updatedDate: 'Dec 30 2026'
 authorName: 'Patrick Moumiet'
 faq:
   - question: 'Is it a violation if my lawyer does not return my calls?'
@@ -50,6 +51,14 @@ toc:
 This page covers the next step when silence continues. For warning signs see [signs your lawyer is not working for you](/blog/signs-your-lawyer-is-not-working-for-you-what-to-do/); for an audit of bills and deliverables see [how to tell if your lawyer is actually working on your matter](/blog/how-to-tell-if-your-lawyer-is-actually-working-on-your-matter/).
 
 ![Five-step escalation ladder when a lawyer is not responding](/images/lawyer-not-returning-calls-what-you-can-do-before-you-switch/steps.webp)
+
+| Step | Action | Target Response Window | Paper Trail Created |
+| :---: | :--- | :---: | :--- |
+| **1** | Specific status email (2–3 concrete questions) | 3 business days | Establishes reasonable request under Rule 1.4 |
+| **2** | Email paralegal, assistant, or partner on file | 2–3 business days | Separates workload delay from neglect |
+| **3** | Dated written demand referencing next deadline | 3–5 business days (sooner if urgent) | Supports file transfer or fee dispute |
+| **4** | State bar help program (CA Bridge, TX CAAP, OR CAO) | 10 business days (CA Bridge) | Non-adversarial nudge before grievance |
+| **5** | Formal file request, switch counsel, or bar complaint | Immediate if deadline/funds at risk | Protects deadlines and unearned retainers |
 
 ## 2. What your lawyer owes you: the duty to communicate
 
@@ -127,7 +136,7 @@ Related: [how do I know if my lawyer is good](/blog/how-do-i-know-if-my-lawyer-i
 
 ## Where DoubleCheck fits
 
-[DoubleCheck](https://www.contactdoublecheck.com) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
+[DoubleCheck Legal](https://contactdoublecheck.com/marketplace) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
 
 **Sources:** [New Hampshire Courts, Rule 1.4 Client Communications](https://www.courts.nh.gov/new-hampshire-rules-professional-conduct/rule-14-client-communications); [Oregon State Bar, Bar Counsel column (2005)](https://www.osbar.org/publications/bulletin/05may/barcounsel.html); [NYSBA Ethics Opinion 396 (1975)](https://nysba.org/?p=9420); [NYSBA, Client Rights and Responsibilities (Dec. 19, 2022)](https://nysba.org/client-rights-and-responsibilities/); [Wisconsin State Bar, Client Bill of Rights](https://www.wisbar.org/forPublic/INeedInformation/Pages/Client's-Bill-of-Rights.aspx); [North Carolina State Bar, Breaking Up Is Hard to Do (June 2017)](https://www.ncbar.gov/for-lawyers/ethics/ethics-articles/breaking-up-is-hard-to-do/); [Minnesota Lawyers Professional Responsibility Board, File Retention and Return (2023)](https://mnbar.org/resources/publications/bench-bar/2023/09/01/file-retention-and-return); [State Bar of Arizona, client file Q&A](https://www.azbar.org/media/kbhpcruv/fileqa07-05-16.pdf); [State Bar of California, Attorney-Client Bridge Program](https://www.calbar.ca.gov/public/concerns-about-attorney/office-public-trust-liaison/office-public-trust-liaison/attorney-client-bridge-program); [State Bar of California, Want to file a complaint](https://www.calbar.ca.gov/public/file-complaints-claims/want-file-complaint); [State Bar of California, Problem with a lawyer](https://www.calbar.ca.gov/Public/Free-Legal-Information/Resolving-Problems/Problem-with-a-Lawyer); [State Bar of Texas, CAAP](https://www.texasbar.com/Content/NavigationMenu/ForThePublic/ProblemswithanAttorney/CAAP/default.htm); [D.C. Office of Disciplinary Counsel, What should you expect](https://www.dcbar.org/Attorney-Discipline/Office-of-Disciplinary-Counsel/Filing-a-Complaint/What-Should-You-Expect).
 

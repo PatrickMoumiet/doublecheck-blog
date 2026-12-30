@@ -1,8 +1,9 @@
 ---
 title: 'How Much Does a Startup Lawyer Cost?'
-seoTitle: 'Startup Lawyer Cost: Published Fees and Packages'
-description: 'What startup lawyers charge, with hourly rates, formation packages, and founder agreement prices attributed to named sources as of 2026.'
+seoTitle: 'Startup Lawyer Cost (2027): $200–$500/hr & Flat Fees'
+description: 'How much does a startup lawyer cost? Published 2026–2027 rates: $200–$500/hr, $500–$5K incorporation, $2K–$5K founder agreements & Year-1 budgets.'
 pubDate: 'Nov 6 2026'
+updatedDate: 'Dec 30 2026'
 authorName: 'Patrick Moumiet'
 faq:
   - question: 'How much does a startup lawyer cost per hour?'
@@ -42,6 +43,17 @@ toc:
 **Quick answer:** In a May 3, 2026 guide, Promise Legal puts startup attorneys at $200 to $500 per hour, a filing-only formation package at about $500 to $2,000, and a full-service formation package at typically $2,500 to $5,000. It estimates total first-year legal spend at $15,000 to $20,000, excluding any capital raise. Thumbtack's national flat-fee average for a corporate lawyer is $290. These are published estimates, not quotes.
 
 ![Published startup lawyer price points](/images/how-much-does-a-startup-lawyer-cost/grid.webp)
+
+| Startup Legal Service | Typical Published Range | Source / Notes |
+| :--- | :---: | :--- |
+| **Startup Attorney Hourly Rate** | **$200 – $500 / hr** | Promise Legal (May 2026); state averages $162–$392/hr (LegalZoom/Statista) |
+| **Filing-Only Incorporation** | **$500 – $2,000** | Excludes state filing fees & registered agent |
+| **Full-Service Formation Package** | **$2,500 – $5,000** | Certificate, bylaws, initial consents & founder equity docs |
+| **Founder Agreement (Equity + IP)** | **$2,000 – $5,000+** | Vesting, roles, IP assignment & deadlock terms |
+| **Founder NDA** | **$500 – $1,500** | Standard mutual or one-way confidentiality |
+| **Year-1 Total Legal Spend (no raise)** | **$15,000 – $20,000** | Promise Legal estimate; priced equity rounds add significantly |
+
+*Comparing fee structures?* See our dedicated breakdown on [startup lawyer pricing: flat fee vs. hourly vs. retainer](/blog/how-much-does-a-startup-business-lawyer-cost-flat-fee-vs-hourly/).
 
 ## 2. What the main services cost, per named sources
 
@@ -85,7 +97,7 @@ Whether to spend on a lawyer at all depends on the stakes; [when to hire a lawye
 
 ## Where DoubleCheck fits
 
-[DoubleCheck](https://www.contactdoublecheck.com) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
+[DoubleCheck Legal](https://contactdoublecheck.com/marketplace) helps businesses and founders start legal work with AI, verify it, and, when professional advice is warranted, connect with an independent attorney, including for immigration questions. Attorney availability and practice areas vary. Attorneys on DoubleCheck are independent professionals; an attorney-client relationship forms only if an attorney accepts your engagement.
 
 **Sources:** [Promise Legal](https://blog.promise.legal/startup-legal-costs/); [Thumbtack](https://thumbtack.com/p/small-business-lawyer-cost); [LegalZoom](https://legalzoom.com/articles/how-much-does-a-lawyer-cost); [Pandev Law](https://www.pandevlaw.com/blog/how-much-does-a-startup-lawyer-cost/).
 
