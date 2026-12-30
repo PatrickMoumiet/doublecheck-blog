@@ -8,6 +8,8 @@ interface Props {
 	pubDate: string;
 	categoryLabel: string;
 	readTime: string;
+	topCtaLabel?: string;
+	disclaimerLine?: string;
 	noindex?: boolean;
 }
 
@@ -18,6 +20,8 @@ const {
 	pubDate,
 	categoryLabel,
 	readTime,
+	topCtaLabel = 'Skip to request form',
+	disclaimerLine = 'Informational only — not legal advice',
 	noindex = true,
 } = Astro.props;
 
@@ -465,9 +469,9 @@ const articleSchema = {
 					<p class="imm-subtitle">{description}</p>
 					<div class="imm-top-actions">
 						<a href="#request-form" class="imm-top-cta">
-							Skip to request form <span aria-hidden="true">↓</span>
+							{topCtaLabel} <span aria-hidden="true">↓</span>
 						</a>
-						<span class="imm-disclaimer-pill">Informational only — not legal advice</span>
+						<span class="imm-disclaimer-pill">{disclaimerLine}</span>
 					</div>
 				</header>
 
