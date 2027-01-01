@@ -28,7 +28,8 @@ export default defineConfig({
 				!page.includes('/learning/') &&
 				!page.includes('/blog/marriage-green-card-attorney-review-before-filing/') &&
 				!page.includes('/blog/marriage-green-card-rfe-attorney-response-guide/') &&
-				!page.includes('/blog/marriage-green-card-interview-attorney-los-angeles/'),
+				!page.includes('/blog/marriage-green-card-interview-attorney-los-angeles/') &&
+				!page.includes('/blog/about-doublecheck-immigration/'),
 			serialize(item) {
 				const path = new URL(item.url).pathname;
 				if (lastmod[path]) item.lastmod = lastmod[path];

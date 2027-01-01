@@ -5,11 +5,13 @@ interface Props {
 	title: string;
 	seoTitle?: string;
 	description: string;
-	pubDate: string;
+	pubDate?: string;
 	categoryLabel: string;
-	readTime: string;
+	readTime?: string;
 	topCtaLabel?: string;
 	disclaimerLine?: string;
+	showTopCta?: boolean;
+	showHeaderCta?: boolean;
 	noindex?: boolean;
 }
 
@@ -22,38 +24,44 @@ const {
 	readTime,
 	topCtaLabel = 'Skip to request form',
 	disclaimerLine = 'Informational only — not legal advice',
+	showTopCta = true,
+	showHeaderCta = true,
 	noindex = true,
 } = Astro.props;
 
-const formattedDate = new Date(`${pubDate}T12:00:00Z`).toLocaleDateString('en-US', {
-	year: 'numeric',
-	month: 'long',
-	day: 'numeric',
-	timeZone: 'UTC',
-});
+const formattedDate = pubDate
+	? new Date(`${pubDate}T12:00:00Z`).toLocaleDateString('en-US', {
+			year: 'numeric',
+			month: 'long',
+			day: 'numeric',
+			timeZone: 'UTC',
+		})
+	: null;
 
 const postUrl = new URL(Astro.url.pathname, Astro.site).toString();
 
-const articleSchema = {
-	'@context': 'https://schema.org',
-	'@type': 'Article',
-	mainEntityOfPage: {
-		'@type': 'WebPage',
-		'@id': postUrl,
-	},
-	headline: title,
-	description,
-	datePublished: `${pubDate}T12:00:00Z`,
-	publisher: {
-		'@type': 'Organization',
-		name: 'DoubleCheck Legal',
-		url: 'https://contactdoublecheck.com',
-		logo: {
-			'@type': 'ImageObject',
-			url: 'https://contactdoublecheck.com/favicon.png',
-		},
-	},
-};
+const articleSchema = pubDate
+	? {
+			'@context': 'https://schema.org',
+			'@type': 'Article',
+			mainEntityOfPage: {
+				'@type': 'WebPage',
+				'@id': postUrl,
+			},
+			headline: title,
+			description,
+			datePublished: `${pubDate}T12:00:00Z`,
+			publisher: {
+				'@type': 'Organization',
+				name: 'DoubleCheck Immigration',
+				url: 'https://contactdoublecheck.com',
+				logo: {
+					'@type': 'ImageObject',
+					url: 'https://contactdoublecheck.com/favicon.png',
+				},
+			},
+		}
+	: null;
 ---
 
 <!doctype html>
@@ -66,7 +74,7 @@ const articleSchema = {
 			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+		{articleSchema && <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />}
 		<style>
 			:root {
 				--imm-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -149,8 +157,9 @@ const articleSchema = {
 				font-family: var(--mono);
 				font-size: 0.85rem;
 				font-weight: 700;
-				letter-spacing: 0.14em;
+				letter-spacing: 0.1em;
 				text-transform: uppercase;
+				white-space: nowrap;
 			}
 
 			.imm-brand img {
@@ -163,10 +172,16 @@ const articleSchema = {
 				color: var(--imm-muted);
 			}
 
+			.imm-brand span.imm-sub {
+				color: var(--imm-accent-dark);
+				margin-left: 0.35em;
+			}
+
 			.imm-nav-actions {
 				display: flex;
 				align-items: center;
 				gap: 1rem;
+				flex-shrink: 0;
 			}
 
 			.imm-nav-link {
@@ -174,13 +189,17 @@ const articleSchema = {
 				font-size: 0.75rem;
 				text-transform: uppercase;
 				letter-spacing: 0.06em;
-				color: var(--imm-muted);
+				color: var(--imm-body);
 				text-decoration: none;
 				font-weight: 600;
+				white-space: nowrap;
+				padding: 0.4rem 0.25rem;
 			}
 
 			.imm-nav-link:hover {
-				color: var(--imm-ink);
+				color: var(--imm-accent-dark);
+				text-decoration: underline;
+				text-underline-offset: 3px;
 			}
 
 			a.imm-nav-cta,
@@ -437,8 +456,30 @@ const articleSchema = {
 			}
 
 			@media (max-width: 640px) {
+				.imm-header-inner {
+					gap: 0.5rem;
+				}
+				.imm-brand {
+					font-size: 0.7rem;
+					letter-spacing: 0.06em;
+					gap: 0.35rem;
+				}
+				.imm-brand img {
+					width: 20px;
+					height: 20px;
+				}
+				.imm-nav-actions {
+					gap: 0.55rem;
+				}
 				.imm-nav-link {
-					display: none;
+					font-size: 0.68rem;
+					letter-spacing: 0.03em;
+				}
+				a.imm-nav-cta,
+				a.imm-nav-cta:visited {
+					min-height: 38px;
+					padding: 0.4rem 0.65rem;
+					font-size: 0.78rem;
 				}
 				.imm-main {
 					padding-top: 1.75rem;
@@ -453,13 +494,15 @@ const articleSchema = {
 		<a href="#main-content" class="imm-skip-link">Skip to main content</a>
 		<header class="imm-header">
 			<div class="imm-header-inner">
-				<a href="https://contactdoublecheck.com" class="imm-brand" aria-label="DoubleCheck Legal home">
+				<a href="https://contactdoublecheck.com" class="imm-brand" aria-label="DoubleCheck Immigration home">
 					<img src="/logo-square.png" alt="" width="24" height="24" />
-					<span>DOUBLE<span class="muted">CHECK</span></span>
+					<span>DOUBLE<span class="muted">CHECK</span><span class="imm-sub">IMMIGRATION</span></span>
 				</a>
 				<div class="imm-nav-actions">
-					<a href="https://blog.contactdoublecheck.com/blog" class="imm-nav-link">Guides</a>
-					<a href="#request-form" class="imm-nav-cta">Request Info</a>
+					<a href="/blog/about-doublecheck-immigration/" class="imm-nav-link">About Us</a>
+					{showHeaderCta && (
+						<a href="#request-form" class="imm-nav-cta">Request Info</a>
+					)}
 				</div>
 			</div>
 		</header>
@@ -469,16 +512,24 @@ const articleSchema = {
 				<header class="imm-hero">
 					<div class="imm-eyebrow-row">
 						<span class="imm-badge">{categoryLabel}</span>
-						<span class="imm-meta">Published {formattedDate} · {readTime}</span>
+						{(formattedDate || readTime) && (
+							<span class="imm-meta">
+								{formattedDate ? `Published ${formattedDate}` : ''}
+								{formattedDate && readTime ? ' · ' : ''}
+								{readTime ?? ''}
+							</span>
+						)}
 					</div>
 					<h1 class="imm-title">{title}</h1>
 					<p class="imm-subtitle">{description}</p>
-					<div class="imm-top-actions">
-						<a href="#request-form" class="imm-top-cta">
-							{topCtaLabel} <span aria-hidden="true">↓</span>
-						</a>
-						<span class="imm-disclaimer-pill">{disclaimerLine}</span>
-					</div>
+					{showTopCta && (
+						<div class="imm-top-actions">
+							<a href="#request-form" class="imm-top-cta">
+								{topCtaLabel} <span aria-hidden="true">↓</span>
+							</a>
+							<span class="imm-disclaimer-pill">{disclaimerLine}</span>
+						</div>
+					)}
 				</header>
 
 				<slot />
