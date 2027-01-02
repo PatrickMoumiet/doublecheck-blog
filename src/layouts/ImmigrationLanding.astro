@@ -12,6 +12,8 @@ interface Props {
 	disclaimerLine?: string;
 	showTopCta?: boolean;
 	showHeaderCta?: boolean;
+	ogImage?: string;
+	ogImageAlt?: string;
 	noindex?: boolean;
 }
 
@@ -26,6 +28,8 @@ const {
 	disclaimerLine = 'Informational only — not legal advice',
 	showTopCta = true,
 	showHeaderCta = true,
+	ogImage = '/images/about-immigration/og-immigration.png',
+	ogImageAlt = 'DoubleCheck Immigration — Connect with independent immigration attorneys for marriage green card applications, RFEs, and interviews.',
 	noindex = true,
 } = Astro.props;
 
@@ -67,7 +71,14 @@ const articleSchema = pubDate
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={seoTitle ?? title} description={description} type="article" noindex={noindex} />
+		<BaseHead
+			title={seoTitle ?? title}
+			description={description}
+			imageSrc={ogImage}
+			imageAlt={ogImageAlt}
+			type="article"
+			noindex={noindex}
+		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
