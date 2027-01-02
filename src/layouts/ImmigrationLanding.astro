@@ -12,6 +12,10 @@ interface Props {
 	disclaimerLine?: string;
 	showTopCta?: boolean;
 	showHeaderCta?: boolean;
+	authorName?: string;
+	authorTitle?: string;
+	authorImage?: string;
+	authorHref?: string;
 	ogImage?: string;
 	ogImageAlt?: string;
 	noindex?: boolean;
@@ -28,6 +32,10 @@ const {
 	disclaimerLine = 'Informational only — not legal advice',
 	showTopCta = true,
 	showHeaderCta = true,
+	authorName,
+	authorTitle,
+	authorImage,
+	authorHref,
 	ogImage = '/images/about-immigration/og-immigration.png',
 	ogImageAlt = 'DoubleCheck Immigration — Connect with independent immigration attorneys for marriage green card applications, RFEs, and interviews.',
 	noindex = true,
@@ -55,6 +63,14 @@ const articleSchema = pubDate
 			headline: title,
 			description,
 			datePublished: `${pubDate}T12:00:00Z`,
+			...(authorName && {
+				author: {
+					'@type': 'Person',
+					name: authorName,
+					...(authorTitle && { jobTitle: authorTitle }),
+					...(authorHref && { url: new URL(authorHref, Astro.site).toString() }),
+				},
+			}),
 			publisher: {
 				'@type': 'Organization',
 				name: 'DoubleCheck Immigration',
@@ -294,7 +310,60 @@ const articleSchema = pubDate
 				font-size: 1.08rem;
 				color: var(--imm-muted);
 				line-height: 1.65;
+				margin: 0 0 1.25rem;
+			}
+
+			.imm-byline {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
 				margin: 0 0 1.35rem;
+			}
+
+			.imm-byline-avatar {
+				width: 44px;
+				height: 44px;
+				border-radius: 50%;
+				object-fit: cover;
+				object-position: center 20%;
+				border: 1px solid var(--imm-border);
+				flex-shrink: 0;
+			}
+
+			.imm-byline-meta {
+				display: flex;
+				flex-direction: column;
+				line-height: 1.35;
+			}
+
+			.imm-byline-label {
+				font-family: var(--mono);
+				font-size: 0.68rem;
+				text-transform: uppercase;
+				letter-spacing: 0.06em;
+				color: var(--imm-muted);
+			}
+
+			.imm-byline-name {
+				font-size: 0.94rem;
+				font-weight: 600;
+				color: var(--imm-ink);
+			}
+
+			.imm-article a.imm-byline-link {
+				color: var(--imm-ink);
+				text-decoration: none;
+			}
+
+			.imm-article a.imm-byline-link:hover {
+				color: var(--imm-accent-dark);
+				text-decoration: underline;
+				text-underline-offset: 2px;
+			}
+
+			.imm-byline-title {
+				font-size: 0.84rem;
+				color: var(--imm-muted);
 			}
 
 			.imm-top-actions {
@@ -368,13 +437,13 @@ const articleSchema = pubDate
 				margin-bottom: 0.55rem;
 			}
 
-			.imm-article :global(a:not(.imm-top-cta)) {
+			.imm-article :global(a:not(.imm-top-cta):not(.imm-byline-link)) {
 				color: var(--imm-accent);
 				text-decoration: underline;
 				text-underline-offset: 2px;
 			}
 
-			.imm-article :global(a:not(.imm-top-cta):hover) {
+			.imm-article :global(a:not(.imm-top-cta):not(.imm-byline-link):hover) {
 				color: var(--imm-accent-dark);
 			}
 
@@ -533,6 +602,30 @@ const articleSchema = pubDate
 					</div>
 					<h1 class="imm-title">{title}</h1>
 					<p class="imm-subtitle">{description}</p>
+					{authorName && (
+						<div class="imm-byline">
+							{authorImage && (
+								<img
+									src={authorImage}
+									alt={`Portrait of ${authorName}`}
+									class="imm-byline-avatar"
+									width="44"
+									height="44"
+								/>
+							)}
+							<div class="imm-byline-meta">
+								<span class="imm-byline-label">Written by</span>
+								<span class="imm-byline-name">
+									{authorHref ? (
+										<a href={authorHref} class="imm-byline-link">{authorName}</a>
+									) : (
+										authorName
+									)}
+								</span>
+								{authorTitle && <span class="imm-byline-title">{authorTitle}</span>}
+							</div>
+						</div>
+					)}
 					{showTopCta && (
 						<div class="imm-top-actions">
 							<a href="#request-form" class="imm-top-cta">
